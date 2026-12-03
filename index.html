@@ -1,336 +1,197 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>东京 + 伊豆跨年行 · 定版详细行程（方案 A 伊东）</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东京跨年行 2026.12.31–2027.1.4｜东京连住 + 伊豆一日往返</title>
 <style>
-  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; margin: 0; padding: 16px; color: #222; background: #faf8f4; line-height: 1.75; }
-  .wrap { max-width: 760px; margin: 0 auto; }
-  h1 { font-size: 24px; margin: 8px 0 4px; }
-  h2 { font-size: 19px; margin: 30px 0 8px; padding-left: 9px; border-left: 4px solid #b3402a; }
-  h3 { font-size: 16px; margin: 16px 0 4px; }
-  .meta { color: #666; font-size: 14px; }
-  .day { background: #fff; border: 1px solid #e7e0d2; border-radius: 10px; padding: 12px 16px; margin: 12px 0; }
-  .day h3 { margin-top: 2px; color: #8c2f1d; }
-  .day img, .hero img { width: 100%; border-radius: 8px; margin: 6px 0; }
-  .duo { display: flex; gap: 8px; }
-  .duo figure { flex: 1; margin: 0; }
-  .duo img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
-  figure { margin: 6px 0; }
-  figcaption { font-size: 12px; color: #888; text-align: center; }
-  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #fff; }
-  th, td { border: 1px solid #ddd3c0; padding: 7px 8px; text-align: left; vertical-align: top; }
-  th { background: #f3ecdd; }
-  .note { background: #fdf6e3; border: 1px solid #eadfc0; border-radius: 8px; padding: 10px 14px; font-size: 14px; }
-  .warn { background: #fdeeee; border: 1px solid #efc5c5; border-radius: 8px; padding: 10px 14px; font-size: 14px; }
-  .pick { background: #eef7ee; border: 1px solid #cfe3cf; border-radius: 8px; padding: 10px 14px; font-size: 14px; }
-  .strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
-  .strip img { width: 100%; height: 120px; object-fit: cover; border-radius: 8px; display: block; }
-  .strip .cap { grid-column: 1 / -1; font-size: 12px; color: #5b6672; }
-  ul { padding-left: 20px; margin: 6px 0; }
-  li { margin: 3px 0; }
-  .t { color: #8c2f1d; font-weight: 600; }
-  footer { color: #999; font-size: 12px; margin: 28px 0 8px; }
-  a { color: #1a5fb4; }
-  svg text { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", sans-serif; }
+  :root{--ink:#1f2430;--sub:#5b6472;--line:#e5e1d8;--bg:#faf8f4;--card:#fff;--accent:#b3402a;--accent2:#2a5d8a;--gold:#a87b1f;--ok:#2e7d4f;--warn:#b3402a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:15.5px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 16px 64px}
+  header{padding:38px 0 8px}
+  h1{font-size:27px;line-height:1.35;letter-spacing:.5px}
+  h1 .thin{color:var(--accent)}
+  .meta{color:var(--sub);font-size:13.5px;margin-top:8px}
+  nav{position:sticky;top:0;background:rgba(250,248,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:9px 16px;z-index:9;margin:14px -16px 0;overflow-x:auto;white-space:nowrap}
+  nav a{color:var(--accent2);text-decoration:none;font-size:13.5px;margin-right:15px;font-weight:600}
+  h2{font-size:21px;margin:38px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
+  h2 small{font-size:13px;color:var(--sub);font-weight:400;margin-left:6px}
+  h3{font-size:16.5px;margin:20px 0 4px}
+  p{margin:6px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0}
+  .callout{border-left:4px solid var(--gold);background:#fdf6e0;border-radius:0 10px 10px 0;padding:12px 16px;margin:12px 0}
+  .callout.red{border-color:var(--warn);background:#fdf0ec}
+  .callout.green{border-color:var(--ok);background:#edf7f1}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+  th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+  th{color:var(--sub);font-weight:600;font-size:13px;background:#f6f3ec}
+  td.num,th.num{text-align:right;white-space:nowrap}
+  .total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+  .gal{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;scroll-snap-type:x mandatory}
+  .gal img{height:168px;width:auto;border-radius:9px;scroll-snap-align:start;flex:none;object-fit:cover}
+  .spot{margin:22px 0}
+  .tags{font-size:12.5px;color:var(--sub)}
+  .tag{display:inline-block;background:#f0ece2;border-radius:20px;padding:1px 9px;margin:2px 3px 2px 0;font-size:12px;color:#6b5d3f}
+  .tag.blue{background:#e7eef5;color:#33536e}.tag.red{background:#f9e8e3;color:#8c3a28}.tag.green{background:#e6f2ea;color:#2e6b47}.tag.money{background:#fdf3d7;color:#7a5c10}
+  ul{margin:6px 0 6px 20px}
+  li{margin:3px 0}
+  .dayhead{display:flex;align-items:baseline;gap:10px;margin-top:32px;flex-wrap:wrap}
+  .dayhead .d{font-size:20px;font-weight:700}
+  .dayhead .w{color:var(--sub);font-size:13.5px}
+  .tl{border-left:2px solid var(--line);margin:10px 0 4px 6px;padding-left:16px}
+  .tl div{margin:8px 0}
+  .tl b.t{color:var(--accent2);font-variant-numeric:tabular-nums}
+  .move{background:#f2f6fa;border:1px solid #dde7f0;border-radius:9px;padding:8px 12px;font-size:14px}
+  .meal{background:#fdfaf2;border:1px solid #eee3c8;border-radius:9px;padding:10px 14px;font-size:14.5px}
+  .meal .opt{margin:6px 0}
+  .meal .opt b{color:#7a5c10}
+  .menu{background:#fff;border:1px solid var(--line);border-radius:9px;padding:10px 14px;margin:8px 0;font-size:14px}
+  .menu table{margin:6px 0}
+  .menu td.p,.menu th.p{text-align:right;white-space:nowrap}
+  .small{font-size:13px;color:var(--sub)}
+  .foot{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);color:var(--sub);font-size:12.5px}
+  @media (max-width:560px){.gal img{height:132px}h1{font-size:23px}}
 </style>
 </head>
 <body>
 <div class="wrap">
+<header>
+  <h1>东京跨年行 <span class="thin">2026.12.31 – 2027.1.4</span></h1>
+  <div class="meta">3 位成人（Qi + 妻子 + 妻子的侄子）｜12/31 下午北京飞、东京时间 21:30 落地羽田 → 1/4 15:00 东京飞回北京｜结构：<b>东京连住 4 晚 + 1/2 伊豆一日往返</b>（2026-12-02 定案）｜住宿：<b>待选</b>（候选在页面下方「住宿待选」一节，夫妻一间、侄子单独一间）</div>
+  <div class="meta">金额格式：人民币 xxx（日元 xxx），按 日元 100 ≈ 人民币 4.17 换算；标「约」的为估算，订前复核。购物集中在 1/3，不拖行李换城。</div>
+</header>
+<nav>
+  <a href="#points">定版要点</a><a href="#d1">12/31</a><a href="#d2">1/1</a><a href="#d3">1/2 伊豆</a><a href="#d4">1/3</a><a href="#d5">1/4</a><a href="#stay">住宿待选</a><a href="#tickets">抢票时间点</a><a href="#sum">花费汇总</a>
+</nav>
 
-<h1>东京 + 伊豆跨年行 · 定版详细行程</h1>
-<p class="meta">方案 A · 伊东基地 ｜ 2026 年 12 月 31 日 – 2027 年 1 月 4 日 ｜ <b>3 位成人</b>（Qi + 妻子 + 侄子）｜ 机票已出票，酒店待订</p>
-
-<div class="note">
-  <b>定版要点</b>：12/31 住品川一带（落地只睡觉，可选轻量跨年）→ 1/1 踊り子号南下伊东、连住 2 晚 → 1/2 大室山 + 城崎海岸徒步 → 1/3 上午回东京、下午购物 + 涩谷 SKY 日落 → 1/4 上午须贺神社《你的名字》楼梯打卡、下午飞北京。购物集中在最后一天半，不拖行李换城。
+<h2 id="points">定版要点 <small>2026-12-02 改定，推翻原「伊东连住」方案 A</small></h2>
+<div class="callout green">
+<b>本版结构</b>：东京连住 4 晚不挪窝；1/2 伊豆一日往返——早上 6 点左右出发、晚上 21–22 点回，坐<b>普通车</b>（踊り子特急最早 8:00 发、最晚 17:59 从伊东回，跟早出晚归对不上，已弃用）。伊东不住宿，原伊东旅馆候选全部作废；1/1 南下、1/3 回程的踊り子抢票也全部取消。
 </div>
-
-<h2>行程路线图</h2>
-<svg viewBox="0 0 800 560" width="100%" role="img" aria-label="行程路线示意图">
-  <rect x="0" y="0" width="800" height="560" fill="#d9ecfa"/>
-  <path d="M240,0 L800,0 L800,120 L756,148 L736,200 L752,238 L716,262 L680,236 L660,196 L662,152 L624,148 L600,205 L600,268 L612,318 L584,352 L562,368 L552,392 L546,402 L540,430 L548,462 L538,498 L505,512 L472,470 L458,408 L466,352 L428,292 L392,205 L330,90 Z" fill="#f3ecd9" stroke="#c9bb96" stroke-width="1.5"/>
-  <path d="M424,272 L454,216 L484,272 Z" fill="#a8bdd0"/>
-  <path d="M443,238 L454,216 L465,238 L458,232 L454,240 L449,232 Z" fill="#ffffff"/>
-  <text x="454" y="292" font-size="12" fill="#5a6b7a" text-anchor="middle">富士山（远眺）</text>
-  <text x="648" y="332" font-size="13" fill="#7aa7c7" font-style="italic">相模湾</text>
-  <text x="392" y="392" font-size="13" fill="#7aa7c7" font-style="italic">骏河湾</text>
-  <path d="M96,66 C320,10 580,80 700,226" fill="none" stroke="#8a94a0" stroke-width="1.6" stroke-dasharray="6 5"/>
-  <text x="36" y="52" font-size="15" font-weight="600" fill="#333">北京</text>
-  <text x="330" y="42" font-size="12" fill="#8a94a0">✈ 12/31 下午飞 · 1/4 15:00 回</text>
-  <path d="M664,214 C640,262 620,300 596,330 C580,352 566,362 560,372 C552,384 548,392 544,400" fill="none" stroke="#2563eb" stroke-width="3"/>
-  <path d="M552,404 C560,388 574,368 592,342 C618,306 640,264 656,222" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 4"/>
-  <text x="576" y="302" font-size="12" fill="#2563eb" transform="rotate(58 576 302)">踊り子号 约 1.5 小时</text>
-  <path d="M708,246 L672,220" stroke="#e07b39" stroke-width="2.4"/>
-  <path d="M664,212 L667,182" stroke="#e07b39" stroke-width="2" stroke-dasharray="4 3"/>
-  <path d="M544,402 L539,426 L549,449" fill="none" stroke="#2e9e5b" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M542,402 C532,408 524,413 518,418" fill="none" stroke="#2e9e5b" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M664,214 C650,198 620,182 604,174" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M666,210 C678,192 692,174 699,161" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M696,156 C672,142 652,134 634,130" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M638,136 C682,162 706,198 709,240" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="5 4"/>
-  <circle cx="712" cy="252" r="5" fill="#345"/>
-  <text x="724" y="257" font-size="13" font-weight="600">羽田机场</text>
-  <circle cx="664" cy="214" r="5" fill="#b3402a"/>
-  <text x="650" y="222" font-size="13" font-weight="600" text-anchor="end">品川（12/31 住）</text>
-  <circle cx="668" cy="178" r="4" fill="#345"/>
-  <text x="680" y="173" font-size="12.5">芝公园 · 东京塔</text>
-  <circle cx="700" cy="158" r="4" fill="#345"/>
-  <text x="712" y="162" font-size="12.5">银座（购物）</text>
-  <circle cx="600" cy="172" r="4" fill="#345"/>
-  <text x="588" y="166" font-size="12.5" text-anchor="end">涩谷 SKY</text>
-  <circle cx="630" cy="128" r="4" fill="#345"/>
-  <text x="618" y="121" font-size="12.5" text-anchor="end">四谷 · 须贺神社</text>
-  <circle cx="560" cy="366" r="3" fill="#999"/>
-  <text x="572" y="361" font-size="11.5" fill="#888">热海（经停）</text>
-  <circle cx="544" cy="400" r="5.5" fill="#b3402a"/>
-  <text x="531" y="396" font-size="13.5" font-weight="700" text-anchor="end">伊东（住 2 晚）</text>
-  <circle cx="538" cy="428" r="4" fill="#345"/>
-  <text x="525" y="434" font-size="12.5" text-anchor="end">伊豆高原</text>
-  <circle cx="516" cy="420" r="4" fill="#345"/>
-  <text x="503" y="413" font-size="12.5" text-anchor="end">大室山</text>
-  <circle cx="550" cy="452" r="4" fill="#345"/>
-  <text x="563" y="457" font-size="12.5">城崎海岸</text>
-  <g font-size="11" fill="#fff" text-anchor="middle" font-weight="700">
-    <circle cx="644" cy="184" r="10" fill="#e07b39"/><text x="644" y="188">1</text>
-    <circle cx="498" cy="366" r="10" fill="#2563eb"/><text x="498" y="370">2</text>
-    <circle cx="574" cy="434" r="10" fill="#2e9e5b"/><text x="574" y="438">3</text>
-    <circle cx="724" cy="134" r="10" fill="#8b5cf6"/><text x="724" y="138">4</text>
-    <circle cx="654" cy="106" r="10" fill="#8b5cf6"/><text x="654" y="110">5</text>
-  </g>
-  <g font-size="12" fill="#444">
-    <rect x="18" y="448" width="246" height="98" rx="8" fill="#ffffff" opacity="0.88"/>
-    <text x="32" y="471">① 12/31 跨年夜（品川/芝公园）</text>
-    <text x="32" y="491">② 1/1 南下伊东　③ 1/2 伊豆高原</text>
-    <text x="32" y="511">④ 1/3 回东京购物　⑤ 1/4 须贺神社</text>
-    <text x="32" y="531" fill="#888">示意图，非真实比例</text>
-  </g>
-</svg>
-
-<h2>逐日详细行程</h2>
-
-<div class="day">
-  <h3>12/31 周四 · 抵达 + 跨年夜（住品川一带）</h3>
-  <ul>
-    <li><span class="t">21:30</span> 落地羽田。出关约 40 分钟，京急线 13 分钟到品川，<b>23:00 前后到酒店</b>，行李放下、人落地</li>
-    <li><span class="t">可选轻量跨年（不累才去）</span>：山手线 2 站到浜松町，吃一碗跨年荞麦面 → 沿芝公园散步，远观东京塔亮灯 → 零点前后回酒店。除夕夜 JR 通宵运行，不怕没车；累了就直接睡，不勉强</li>
-    <li>这一晚只解决睡觉，酒店选品川站步行圈内的 3 人房（见住宿一节）</li>
-  </ul>
-  <figure><img src="img/tokyotower.jpg" alt="芝公园看东京塔夜景"><figcaption>芝公园步道尽头的东京塔 — 跨年夜散步的终点（示意，冬季夜景）</figcaption></figure>
-</div>
-
-<div class="day">
-  <h3>1/1 周五 · 睡到自然醒，南下伊东（住伊东 · 第 1 晚）</h3>
-  <ul>
-    <li><span class="t">上午</span> 睡到自然醒，品川站附近吃个悠闲早午餐；大箱子可以先宅急便寄去伊东旅馆，或随车带走（踊り子号有行李架）</li>
-    <li><span class="t">中午</span> 品川站乘<b>踊り子号</b>南下（全车指定席，约 1 小时 30 分）：右手边是相模湾海岸线，热海之后一路贴海走</li>
-    <li><span class="t">约 13:00</span> 到伊东站。先去旅馆放行李，下午二选一轻松版：<b>小室山</b>缆椅上山顶环步道（约 40 分钟，看海和伊豆大岛）或伊东海岸/橘子之路散步</li>
-    <li><span class="t">傍晚</span> 回住处休息；若住带私汤的，入住时先把包场风吕时段约好</li>
-    <li><span class="t">晚餐</span> 伊东名物<b>金目鲷</b>：红烧（煮付け）或涮涮锅，配伊豆地酒/静冈麦酒。元旦晚上开门的店不多，且 かめや楽寛 在售为素泊まり — 餐厅要提前订位</li>
-  </ul>
-  <div class="duo">
-    <figure><img src="img/odoriko.jpg" alt="踊り子号沿海岸线行驶"><figcaption>踊り子号（E257 系）沿相模湾海岸线 — 坐右侧靠窗</figcaption></figure>
-    <figure><img src="img/komuroyama.jpg" alt="小室山与缆椅"><figcaption>小室山与山顶缆椅（图为春季；1 月山色偏枯，视野更通透）</figcaption></figure>
-  </div>
-  <figure><img src="img/kinmedai.jpg" alt="金目鲷红烧"><figcaption>金目鲷红烧（煮付け）— 伊东晚餐的主角</figcaption></figure>
-</div>
-
-<div class="day">
-  <h3>1/2 周六 · 大室山 + 城崎海岸徒步（住伊东 · 第 2 晚）</h3>
-  <ul>
-    <li><span class="t">09:00 前</span> 到<b>大室山</b>（伊豆高原，缆椅上山）：山顶火山口环形步道约 1 公里、40 分钟走完，碗状火山口 + 富士山 + 相模湾同框。1 月是全年看富士山概率最高的季节；山是枯色（绿色要 5 月后），胜在视野。缆椅 9 点开门即到，避开 20–30 分钟排队</li>
-    <li><span class="t">中午</span> 伊豆高原站周边午餐（海鲜丼或荞麦面）</li>
-    <li><span class="t">下午</span> <b>城崎海岸</b>徒步：门胁吊桥 → 半四郎落し → 桥立吊桥，约 5 公里 / 2.5–3 小时。柱状节理悬崖 + 松林 + 海蚀洞，是伊豆东海岸最精华的一段；只背小包，大行李留在旅馆</li>
-    <li><span class="t">傍晚回旅馆</span> 泡汤、晚餐；<span class="t">晚上可选</span> 伊豆 Gran Illumi 灯光秀（伊豆高原，打车往返）</li>
-  </ul>
-  <div class="duo">
-    <figure><img src="img/omuroyama.jpg" alt="大室山"><figcaption>大室山 — 火山口环步道与富士山同框</figcaption></figure>
-    <figure><img src="img/jogasaki.jpg" alt="城崎海岸"><figcaption>城崎海岸 — 吊桥与柱状节理悬崖</figcaption></figure>
-  </div>
-  <div class="warn"><b>1/2 唯一要拍板的小分叉</b>：伊豆仙人掌动物园的<b>水豚泡汤</b>是冬季限定（今年季 2026-11-21 至 2027-04-04，假期场次 10:30 与 13:30）。13:30 场会切掉城崎海岸的后半段。二选一：<b>徒步完整版</b>（大室山+城崎全程）或<b>水豚版</b>（上午大室山 → 13:30 水豚 → 城崎只走门胁吊桥精华段）。</div>
-  <figure><img src="img/capybara.jpg" alt="水豚泡温泉"><figcaption>冬季限定的水豚泡汤 — 选水豚版才会去</figcaption></figure>
-</div>
-
-<div class="day">
-  <h3>1/3 周日 · 回东京：购物 + 涩谷 SKY 日落（住东京）</h3>
-  <ul>
-    <li><span class="t">上午</span> 睡个懒觉，10 点前后乘踊り子号北上（避开下午返程最高峰），约中午到东京，先去酒店放行李</li>
-    <li><span class="t">下午</span> <b>新年初卖购物</b>：银座（旗舰店+百货福袋）或涩谷（年轻品牌+杂货），买完直接回酒店放下 — 所有购物都集中在这一天半，不拖着走</li>
-    <li><span class="t">16:00 左右</span> <b>涩谷 SKY</b> 入场：230 米露天屋顶，一张票连看日落（约 16:35）→ 蓝调时刻 → 夜景。票只提前 14 天开售，<b>12 月 20 日 00:00（日本时间）</b>抢 1/3 的日落场，15:00 后入场票人民币 142/人（日元 3,400），入场带护照</li>
-    <li><span class="t">晚上</span> 涩谷/银座附近晚餐，早点休息</li>
-  </ul>
-  <figure><img src="img/shibuyasky.jpg" alt="涩谷 SKY 屋顶"><figcaption>涩谷 SKY 屋顶层 — 玻璃幕墙边的沙发区，视野无遮挡</figcaption></figure>
-</div>
-
-<div class="day">
-  <h3>1/4 周一 · 须贺神社打卡 + 回程</h3>
-  <ul>
-    <li><span class="t">上午</span> 睡到自然醒，退房寄存行李后去<b>四谷须贺神社</b>：只在参道那段红扶手楼梯拍照（《你的名字》结尾重逢的楼梯），不参拜，约 30 分钟。1/4 人潮已散，不用排队</li>
-    <li><span class="t">11:00 前</span> 回酒店取行李，最后补一轮伴手礼（东京站/机场）</li>
-    <li><span class="t">12:00</span> 出发去羽田（品川出发京急 13 分钟；若住银座/涩谷预留 40 分钟）</li>
-    <li><span class="t">15:00</span> 东京飞北京（以出票时间为准）</li>
-  </ul>
-  <figure><img src="img/suga1.jpg" alt="须贺神社楼梯"><figcaption>须贺神社参道楼梯 — 红色扶手就是电影里的同款角度（从楼梯顶端俯瞰）</figcaption></figure>
-</div>
-
-<h2>住宿方案（3 位成人 · 干净优先）</h2>
-<p class="meta"><b>价格格式统一为：人民币 xxx（日元 xxx）</b>，按 2026-11-20 汇率（100 日元 ≈ 人民币 4.19）换算，实际支付以当日汇率为准。<b>温泉已改为可选项</b>（2026-11-20 定：北京温泉也不错，不必为泡汤绑住选择）— 排序改为先看干净、位置、价格，有私汤算加分。伊东 2 晚三条路线：<b>旅馆派</b>（伊东站旁、省心）、<b>Airbnb 别墅派</b>（空间大，但多在山坡上要车）、<b>无温泉干净派</b>（宇佐美站旁，性价比高）。</p>
-
-<h3>Airbnb 整套（伊豆高原 / 伊东）</h3>
-<table>
-  <tr><th style="width:24%">房源</th><th style="width:15%">2 晚总价</th><th>要点</th></tr>
-  <tr>
-    <td><a href="https://www.airbnb.ie/rooms/600589993060321508">Cozy OceanView House（伊豆高原）</a><br>⭐4.91 · 303 条评价 · 超赞房东</td>
-    <td><b>人民币 6,420（日元 153,300）</b><br><span class="meta">另付入汤税人民币 75（日元 1,800），3 人 2 晚现金付</span></td>
-    <td><b>私汤最正的一家</b>：桧木浴池引天然温泉水，评价里多人夸室内温泉+海景。1 大床+被褥充足，3 人绰绰有余；厨房、洗衣机都有。缺点：山坡上，离伊豆高原站开车 5 分钟，<b>没车要打车</b>；本组最贵
-      <div class="strip"><img src="img/cozy1.jpg" alt="Cozy 露台海景"><img src="img/cozy5.jpg" alt="Cozy 客厅"><img src="img/cozy3.jpg" alt="Cozy 桧木温泉浴池"><span class="cap">▲ 实拍：海景露台（带烧烤炉）/ 木质客厅 / 桧木温泉浴池</span></div></td>
-  </tr>
-  <tr>
-    <td><a href="https://www.airbnb.ie/rooms/1074908430352902356">Oceanview Deck Lodge（热川方向）</a><br>⭐4.95 · 258 条评价 · 清洁 4.9</td>
-    <td><b>人民币 2,970（日元 70,900）</b><br><span class="meta">原价人民币 4,750（日元 113,285）的折扣价</span></td>
-    <td><b>性价比最高</b>：木甲板上的私人露天浴池看海，90 条评价专门夸干净。3 张单人床+和室被褥。缺点：浴池<b>未确认是天然温泉水</b>（按露天热水池看待）；离车站开车 15–25 分钟，必须有车
-      <div class="strip"><img src="img/deck1.jpg" alt="Deck Lodge 客厅餐厅"><img src="img/deck3.jpg" alt="Deck Lodge 海景甲板"><img src="img/deck8.jpg" alt="Deck Lodge 露天浴池"><span class="cap">▲ 实拍：挑高客厅餐厅（落地窗外就是海）/ 海景木甲板 / 甲板上的露天浴池（对面是大岛）</span></div></td>
-  </tr>
-  <tr>
-    <td><a href="https://www.airbnb.ie/rooms/1485409690132560711">Izu Private Villa（伊豆高原）</a><br>⭐4.94 · 仅 31 条评价 · 清洁 4.9</td>
-    <td><b>人民币 4,190（日元 100,000）</b><br><span class="meta">另付入汤税人民币 75（日元 1,800）</span></td>
-    <td>天然温泉（对马温泉源泉）+森林甲板，每天 3 班免费接送伊豆高原站，<b>不用自己开车也能住</b>。缺点：评价数少（新房东 7 个月），且位于土砂灾害警戒区边缘 — 列为备选</td>
-  </tr>
-  <tr>
-    <td><a href="https://www.airbnb.ie/rooms/1323446607033654360">Usami Seaside [201]（宇佐美）</a><br>⭐4.95 · 169 条评价 · 清洁 4.9</td>
-    <td><b>人民币 2,640 起（日元 63,000）</b></td>
-    <td><b>无车最友好</b>：宇佐美站步行 5 分钟，坐 1 站到伊东；海滩步行 1 分钟，新评价都夸宽敞干净。缺点：<b>没有温泉</b>，只有普通浴缸 — 泡汤要去外面日归温泉
-      <div class="strip"><img src="img/usami3.jpg" alt="Usami Seaside 客厅"><img src="img/usami4.jpg" alt="Usami Seaside 卧室"><img src="img/usami1.jpg" alt="Usami Seaside 厨房"><span class="cap">▲ 实拍：明亮的客厅 / 榻榻米卧室（两张正经床）/ 厨房带洗烘一体机</span></div></td>
-  </tr>
-  <tr>
-    <td><a href="https://www.airbnb.ie/rooms/50732422">Kuragean Miyakawa（宇佐美）</a><br>⭐4.86 · 223 条评价 · 清洁 4.9</td>
-    <td><b>人民币 2,520（日元 60,200）</b><br><span class="meta">12/27 前免费取消</span></td>
-    <td>最便宜：整层出租、离海滩 30 秒、步行 10 分钟有日归温泉。缺点：全被褥没有床；房东住楼上（独立入口）；22 点后室外要安静</td>
-  </tr>
-</table>
-<div class="note"><b>别墅派的共同前提</b>：伊豆高原的房子都在山坡上，景点之间靠巴士班次稀疏。选 #1/#2 等于默认<b>打车或租车</b>（伊东站租车 2 天人民币 630–1,050（日元 15,000–25,000），另算）；选旅馆则全程电车+步行。这一点和下面的旅馆方案一起拍板。</div>
-
-<h3>旅馆派（伊东站旁，全程电车+步行）</h3>
-<div class="pick">
-  <b>かめや楽寛（Kameya Rakan）— 3 人实查后唯一全达标的一家</b>（伊东站步行 3 分钟）<br>
-  海侧 10 叠和室（3 套被褥入住前铺好），素泊まり（不含餐），含 1 次 45 分钟包场露天风吕（4 种包场池任选，可容 3 人；另有免费家庭风吕先到先得）：
-  <ul>
-    <li><b>人民币 4,010（日元 95,760）</b> — Jalan 限时价（<b>须在 11 月 30 日前订</b>），2 晚含税，余房 10 间以上</li>
-    <li><b>人民币 4,220（日元 100,800）</b> — 同房型常规价；人民币 4,470（日元 106,800）为含 2 次包场版</li>
-    <li>取消：<b>12 月 24 日前免费</b>，之后按 20%→100% 递增；入汤税口径不一致，最多另备人民币 75（日元 1,800）现金</li>
-    <li>口碑：Jalan 4.4（4,327 条），清洁 4.1 — 没有卫生红旗，但也不是新酒店；包场风吕是翻新过的，风吕评分 4.5</li>
-    <li>不含餐：晚餐在镇上吃金目鲷（元旦要提前订位），早餐站前解决 — 对我们反而自由</li>
-  </ul>
-  <b>更便宜的订法（Booking.com）</b>：同店无景观和室（18㎡、房内无浴室）3 人 2 晚 <b>人民币 3,040（日元 72,622）</b>（含税，合作价）至 <b>人民币 3,270（日元 78,001）</b>（标准价），12/25 前免费取消 — 比 Jalan 便宜约人民币 1,000；包场风吕改为按次付费（人民币 105–147/45 分钟，日元 2,500–3,500），泡 2 次总价仍比 Jalan 版低。代价：无景观、房内洗澡要去风吕区，且合作价只剩 1 间。
-  <div class="strip"><img src="img/kameya1.jpg" alt="かめや楽寛 海侧外观"><img src="img/kameya2.jpg" alt="かめや楽寛 和室（三人铺床）"><img src="img/kameya3.jpg" alt="かめや楽寛 包场露天风吕"><span class="cap">▲ かめや楽寛 实拍：海侧外观 / 和室铺 3 床的样子 / 包场露天风吕（室内池+露天池，玻璃外就是海）</span></div>
-</div>
-<div class="note"><b>口碑之王（无温泉硬要求后新增）：K's House 伊东温泉</b> — 百年历史建筑旅馆（注册文化财产），Booking ⭐9.3、<b>清洁 9.2</b>、员工 9.6，伊东站步行 9 分钟。3 人和室三人间 2 晚 <b>人民币 4,490（日元 107,100）</b>（含税）。馆内有温泉（公共+包场都有）。缺点明确：<b>共用浴室、不可退款</b>（可改期）、20:30 锁门。适合「口碑和氛围优先、能接受共用浴室」的选法。
-  <div class="strip"><img src="img/kshouse1.jpg" alt="K's House 河畔夜景"><img src="img/kshouse2.jpg" alt="K's House 和室"><img src="img/kshouse3.jpg" alt="K's House 温泉"><span class="cap">▲ K's House 实拍：松川河畔的百年木楼夜景 / 榻榻米和室 / 石造温泉浴池</span></div>
-</div>
-<div class="warn"><b>其他旅馆全灭（1/1 入住的瓶颈）</b>：伊东游季亭、Laforet 汤之庭、青山やまと、风之薰 UMI 等 <b>1/1–1/3 全部售罄或候补</b>；伊东 Hotel 聚乐有房但人民币 13,850（日元 330,600），超预算 2 倍且可订房型没有包场风吕。所以旅馆派实际只有 かめや楽寛 一个选项 — 好消息是它价格、位置、私汤全达标。</div>
-<h3>东京两晚（3 人实查，2026-11-20）</h3>
-<p class="meta">12/31 已按<b>人均人民币 800–1,000（3 人总价 ≤ 3,000）</b>的上限重查：预算内<b>没有三人间，全部是 2 间房组合</b>；价格已按 Booking 结算页含税总价核过（列表标价不含 10% 消费税，是个坑），住宿税按每人每晚约人民币 8（日元 200）估算计入。原候选 Strings（人民币 6,480（日元 154,560））和品川王子 2 间（人民币 4,550（日元 108,534））均超预算，淘汰。</p>
-<table>
-  <tr><th style="width:22%">日期 / 酒店</th><th style="width:15%">总价</th><th>要点</th></tr>
-  <tr>
-    <td>12/31 田町<br><b>相铁 Fresa Inn 东京田町</b><br>⭐8.5 · 清洁 8.9 · 位置 9.1</td>
-    <td><b>人民币 2,841（日元 67,800）</b><br><span class="meta">2 间房（双人+单人，别馆）· 12/29 前免费取消</span></td>
-    <td><b>综合最稳</b>：田町站步行 5 分钟，山手线 2 站到品川（第二天坐踊り子号方便）、1 站到浜松町转单轨去羽田。评分、清洁、位置三项都在线</td>
-  </tr>
-  <tr>
-    <td>12/31 品川<br><b>Smile Hotel 品川泉岳寺站前</b><br>⭐8.5 · 清洁 8.9 · 员工 9.3</td>
-    <td><b>人民币 2,994（日元 71,448）</b><br><span class="meta">2 间双人房 · 12/29 前免费取消</span></td>
-    <td><b>交通最优</b>：泉岳寺站步行 3–4 分钟，京急 1 站到品川、且直达羽田（落地当晚最省事）。注意：这是 Booking <b>Genius 会员价</b>（免费注册即可），且贴着 3,000 上限，涨价就出局</td>
-  </tr>
-  <tr>
-    <td>12/31 户越<br><b>APA 品川户越站前</b><br>⭐8.1 · 清洁 8.6</td>
-    <td><b>人民币 2,759（日元 65,850）</b><br><span class="meta">2 间房（双人+单人）· 12/30 前免费取消 · 到店付</span></td>
-    <td>户越站步行 1 分钟，旁边就是户越银座商店街；去品川两站一换乘（经泉岳寺）。价格比 Fresa 再便宜一点，位置稍偏</td>
-  </tr>
-  <tr>
-    <td>12/31 新桥<br><b>APA 新桥御成门</b><br>⭐7.8 · 清洁 8.4</td>
-    <td><b>人民币 2,936（日元 70,080）</b><br><span class="meta">2 间房（一间含早）· 12/30 前免费取消</span></td>
-    <td><b>跨年夜最方便</b>：芝公园/东京塔就在步行圈里，放下行李出门看塔不用坐车；浜松町步行 10 分钟转单轨去羽田。代价：评分是这组里偏低的</td>
-  </tr>
-  <tr>
-    <td>12/31 品川<br><b>FLEXSTAY INN 品川</b><br>⭐7.7 · 清洁 8.1</td>
-    <td><b>人民币 2,672（日元 63,780）</b><br><span class="meta">2 间小双人房 · 12/30 前免费取消</span></td>
-    <td>全场最便宜，北品川站步行 2 分钟。但<b>前台只到 22:00，你们约 23 点才到</b> — 订前必须先联系酒店确认深夜入住安排，确认不了就排除；另无电梯、不含每日打扫</td>
-  </tr>
-  <tr>
-    <td>1/3 涩谷<br><b>Cerulean Tower 东急</b><br>⭐9.2 · 清洁 9.5</td>
-    <td><b>人民币 5,370（日元 128,149）</b>（可取消）<br><b>人民币 3,380（日元 80,706）</b>（不可退）<br><span class="meta">1 间房 37.6㎡</span></td>
-    <td><b>品质最佳</b>：清洁分全场最高，涩谷站步行 5 分钟，去 SKY 步行可达。不可退价便宜近 5 万，但行程已定版的话可以考虑
-      <div class="strip"><img src="img/cerulean1.jpg" alt="Cerulean Tower 涩谷夜景"><img src="img/cerulean2.jpg" alt="Cerulean Tower 客房"><img src="img/cerulean3.jpg" alt="Cerulean Tower 景观浴室"><span class="cap">▲ 实拍：Cerulean Tower 与涩谷黄昏 / 高层客房 / 带景观大窗的浴室</span></div></td>
-  </tr>
-  <tr>
-    <td>1/3 涩谷<br><b>涩谷 Excel 东急</b><br>⭐8.9 · 清洁 9.2 · 车站直结</td>
-    <td><b>人民币 3,740（日元 89,147）</b><br><span class="meta">2 间房合计 · 1/2 前免费取消</span></td>
-    <td>无三人间，2 间房组合（单人间+双人间）；就在涩谷站楼上、SKY 步行 5 分钟，位置无敌</td>
-  </tr>
-  <tr>
-    <td>1/3 银座<br><b>三井花园银座 Premier</b><br>⭐8.4 · 清洁 8.7</td>
-    <td><b>人民币 3,290（日元 78,406）</b><br><span class="meta">1 间房 40㎡ · 黑五价 · 12/31 前免费取消</span></td>
-    <td>房间最大（40㎡ 大床房），银座购物最方便；但第 3 人怎么睡要订前确认（该店不提供加床），且去涩谷 SKY 要坐一段电车</td>
-  </tr>
-  <tr>
-    <td>1/3 银座<br><b>Hotel Gracery 银座</b><br>⭐8.0 · 清洁 8.2</td>
-    <td><b>人民币 1,180（日元 28,280）</b><br><span class="meta">真三人间 23㎡ · 1/2 前免费取消</span></td>
-    <td><b>价格断层最低</b>：3 张单人床的真三人间，银座站 2–3 分钟。代价：23㎡ 三人偏挤、清洁分全场最低 — 和「干净优先」有冲突，只列作预算备选</td>
-  </tr>
-</table>
-<div class="pick"><b>我的倾向</b>：12/31 只睡一晚、别为它花大钱 — <b>相铁 Fresa Inn 田町</b>（均衡）或 <b>Smile 泉岳寺</b>（交通最优，但要 Genius 价且贴上限）；想把跨年夜出门看塔做到最省事就选 APA 御成门。1/3 选 <b>Cerulean Tower</b>（SKY 步行可达 + 清洁 9.5），预算敏感就 Excel 2 间。银座两家适合把购物重心放银座时选。</div>
-
-
-<h3>东京 Airbnb 整套（新增对比 · 3 人合住一套，自助入住）</h3>
-<p>和酒店最大的区别：<b>3 人住一套、共用一个卫生间</b>，换来明显更低的价格和更大的公共空间；而且全是密码锁自助入住，<b>12/31 深夜 23 点抵达完全没问题</b>（不用担心前台下班）。价格为含清洁费+服务费的 1 晚总价。</p>
-
-<p><b>12/31 一晚（品川方向）</b></p>
-<table>
-<tr><th>房源</th><th>1 晚总价</th><th>评分</th><th>睡位 / 位置</th><th>取消</th></tr>
-<tr><td><a href="https://www.airbnb.ie/rooms/1542728758610002698" target="_blank"><b>五反田 · 目黑川畔公寓 ⭐首选</b></a></td><td><b>人民币 1,973（日元 47,100）</b></td><td>4.87（111 条）清洁 4.9 · 超赞房东</td><td>2 张双人床，28㎡；五反田站步行 4 分，电车 5 分到品川</td><td>24 小时内免费，之后不可退（最严）</td></tr>
-</table>
-<div class="strip"><img src="img/ta2a.jpg" alt=""><img src="img/ta2b.jpg" alt=""><img src="img/ta2c.jpg" alt=""></div><p class="cap">五反田公寓实拍：双床+餐桌+小厨房 / 窗外就是目黑川 / 餐区与电视</p>
-<table>
-<tr><td><a href="https://www.airbnb.ie/rooms/674386631131221977" target="_blank">Live Casa 浜松町</a></td><td>人民币 2,337（日元 55,780，页面标注税前）</td><td>4.79（1,286 条）清洁 4.8 · 超赞房东</td><td>2 双人床+2 沙发床；浜松町步行 6 分，能走去东京塔</td><td>12/1 前免费取消</td></tr>
-<tr><td><a href="https://www.airbnb.ie/rooms/961282039020140354" target="_blank">Seaside 田町</a></td><td>人民币 1,927（日元 46,000）</td><td>4.75（1,110 条）清洁 4.7 · 略低于 4.8 线</td><td>1 双人床+1 沙发床；田町站步行 8 分</td><td>12/30 前免费取消（最宽松）</td></tr>
-<tr><td><a href="https://www.airbnb.ie/rooms/1460658771392786032" target="_blank">浜松町影院复式（超预算）</a></td><td>人民币 4,935（日元 117,780）</td><td>4.94（77 条）清洁 4.9 · 超赞房东</td><td>4 张双人床但全是上下铺；浜松町步行 4 分</td><td>24 小时内免费</td></tr>
-</table>
-<div class="strip"><img src="img/ta3a.jpg" alt=""><img src="img/ta3b.jpg" alt=""><img src="img/ta3c.jpg" alt=""></div><p class="cap">Live Casa 浜松町实拍：客厅兼卧室 / 双人床 / 户型图（独立卫浴）</p>
-<div class="strip"><img src="img/ta4a.jpg" alt=""><img src="img/ta4b.jpg" alt=""><img src="img/ta4c.jpg" alt=""></div><p class="cap">Seaside 田町实拍：开间全景 / 沙发床展开后 / 厨房与玄关</p>
-
-<p><b>1/3 一晚（涩谷）</b></p>
-<table>
-<tr><th>房源</th><th>1 晚总价</th><th>评分</th><th>睡位 / 位置</th><th>取消</th></tr>
-<tr><td><a href="https://www.airbnb.ie/rooms/1253258998893336802" target="_blank"><b>涩谷 50㎡ 两居 · 投影大宅 ⭐首选</b></a></td><td><b>人民币 2,453（日元 58,544）</b></td><td>4.95（97 条）清洁 5.0</td><td>4 张双人床、2 间卧室、50㎡；涩谷站步行约 10 分</td><td>12/4 前免费取消</td></tr>
-</table>
-<div class="strip"><img src="img/tb1a.jpg" alt=""><img src="img/tb1b.jpg" alt=""><img src="img/tb1c.jpg" alt=""></div><p class="cap">涩谷 50㎡ 两居实拍：工业风客厅+开放厨房 / 巨幕投影 / 窗边吧台厨房（注意：隔断不到天花板、无浴缸）</p>
-<table>
-<tr><td><a href="https://www.airbnb.ie/rooms/1441316368832113356" target="_blank">涩谷公寓 203B</a></td><td>人民币 1,613（日元 38,500）</td><td>4.83（328 条）清洁 4.9</td><td>2 张真双人床、1.5 个卫生间；涩谷步行 7 分、神泉站 1 分</td><td>24 小时内免费，12/27 前部分退</td></tr>
-<tr><td><a href="https://www.airbnb.ie/rooms/1592681424344885669" target="_blank">涩谷超赞房东公寓</a></td><td>人民币 1,614（日元 38,510）</td><td>4.83（42 条）清洁 4.8 · 超赞房东</td><td>2 小双人床+1 单人床，两间相通；涩谷步行 8 分</td><td>24 小时后不可退；评价少、行李多偏挤</td></tr>
-<tr><td><a href="https://www.airbnb.ie/rooms/969198716071515912" target="_blank">涩谷最便宜（睡位挤）</a></td><td>人民币 1,496（日元 35,700）</td><td>4.86（624 条）清洁 4.9 · 超赞房东</td><td>高架床+地上被褥，20㎡；涩谷步行 7 分、十字路口 5 分</td><td>12/4 前免费取消</td></tr>
-</table>
-<div class="strip"><img src="img/tb3a.jpg" alt=""><img src="img/tb3b.jpg" alt=""><img src="img/tb3c.jpg" alt=""></div><p class="cap">涩谷公寓 203B 实拍：开放式床区 / 两间卧室相望 / 第二间卧室</p>
-<div class="strip"><img src="img/tb4a.jpg" alt=""><img src="img/tb4b.jpg" alt=""><img src="img/tb4c.jpg" alt=""></div><p class="cap">涩谷超赞房东公寓实拍：相通的两间房 / 餐桌与床 / 小厨房</p>
-<div class="strip"><img src="img/tb2a.jpg" alt=""><img src="img/tb2b.jpg" alt=""><img src="img/tb2c.jpg" alt=""></div><p class="cap">涩谷最便宜实拍：高架床+客厅 / 高架床下铺被褥 / 阳台边地铺 — 便宜但 3 个成人睡得挤</p>
-
-<h2>抢票与订票时间点</h2>
+<div class="card">
 <ul>
-  <li><b>酒店</b>：选定就订 — 新年档房源只减不增，Airbnb 好房源同理</li>
-  <li><b>12 月 1 日 10:00（日本时间）</b>：1/1 南下踊り子号指定席开售（3 张连座）</li>
-  <li><b>12 月 3 日 10:00（日本时间）</b>：1/3 回东京车次开售（返程最高峰日）</li>
-  <li><b>12 月 20 日 00:00（日本时间）</b>：涩谷 SKY 1/3 门票开售，抢 16:00 前后日落场</li>
+<li><b>12/31 周四</b>：21:30 落地羽田，到酒店约 23:00，落地只睡觉（可选轻量跨年散步）</li>
+<li><b>1/1 周五</b>：东京慢日——睡到自然醒、东京塔/芝公园散步，早睡为第二天 6 点出发蓄力；避开初诣人潮</li>
+<li><b>1/2 周六</b>：伊豆一日往返——大室山 + 城崎海岸 + 水豚泡汤（场次二选一，见当日说明）</li>
+<li><b>1/3 周日</b>：购物主场（银座/涩谷初売）+ 涩谷 SKY 日落</li>
+<li><b>1/4 周一</b>：须贺神社《你的名字》楼梯拍照（只拍照、不参拜）→ 羽田 15:00 飞北京</li>
+<li><b>不排</b>：晴空塔（Qi 2017 年去过）、teamLab（已取消）</li>
 </ul>
+<p class="small">天气：出发还远，先记气候常态——东京 1 月上旬白天约 5–10°C、夜间接近 0°C，晴天多、空气干冷；伊豆高原海风大，体感再低 2–3°C，大室山山顶要带防风外套。1 月是全年看富士山概率最高的季节。出发前一周再拉预报复核更新本页。</p>
+</div>
 
-<h2>还剩几个小拍板</h2>
+<h2>逐日行程 <small>交通段用蓝框、吃饭段用黄框，钱标在发生的那一步</small></h2>
+
+<div class="dayhead" id="d1"><span class="d">周四 12/31 · 抵达 + 跨年夜</span><span class="w">落地日，只解决睡觉</span></div>
+<div class="tl">
+  <div><b class="t">21:30</b> 落地羽田机场。出关 + 取行李约 40–60 分钟。</div>
+  <div class="move"><b>交通</b>：京急线或东京单轨电车进城（取决于最终酒店位置：品川方向走京急约 15 分钟，浜松町方向走单轨约 18 分钟）。除夕夜 JR 通宵运行，不怕没车；打车到品川一带约 25 分钟也可备选。</div>
+  <div><b class="t">23:00 前后</b> 到酒店放行李。这一晚的酒店要求只有两条：深夜能入住（Airbnb 密码锁自助入住最稳）、离车站近。</div>
+  <div><b class="t">可选</b> 轻量跨年（不累才去）：若住芝公园/浜松町一带，步行去芝公园远观东京塔跨年亮灯，吃一碗跨年荞麦面再回；累了直接睡——1/1 本来就是慢日，不勉强。</div>
+  <div class="gal"><img src="img/tokyotower.jpg" alt="芝公园步道尽头的东京塔夜景"></div>
+</div>
+
+<div class="dayhead" id="d2"><span class="d">周五 1/1 · 东京慢日</span><span class="w">睡到自然醒，早睡蓄力</span></div>
+<div class="tl">
+  <div><b class="t">上午</b> 睡到自然醒，酒店附近吃个悠闲早午餐。元旦当天多数小店关门，车站商场和连锁店正常开。</div>
+  <div><b class="t">下午</b> 芝公园 + 东京塔散步（外观为主，登不登塔看当天排队情况）；或就在酒店周边逛逛、补觉。初诣期间神社寺庙人潮最密，我们不参与，也避开那几个点位周边的拥堵路段。</div>
+  <div class="meal"><b>晚餐</b>：酒店附近解决，吃点热乎的。明天 6 点出发，<b>21 点前回房、早睡</b>是今天最重要的安排。</div>
+</div>
+
+<div class="dayhead" id="d3"><span class="d">周六 1/2 · 伊豆一日往返</span><span class="w">全程普通车，早出晚归，本行程体力峰值日</span></div>
+<div class="tl">
+  <div class="move"><b>交通（去程）</b>：约 <b>06:00 东京站</b>乘东海道线普通车 → 热海换乘伊东线 → <b>约 08:15 到伊东</b> → 换伊豆急行线 → <b>约 08:45 到伊豆高原</b>。东京–伊东单程 人民币 96（日元 2,310）/人；伊豆急行伊东–伊豆高原段另付约 人民币 29（日元 700）/人（约数，以现场为准）。</div>
+  <div><b class="t">09:00</b> <b>大室山</b>：缆椅开门第一批上山，避开 20–30 分钟排队。山顶火山口环形步道约 1 公里、40 分钟走完，碗状火山口 + 富士山 + 相模湾同框。1 月山色偏枯，胜在视野通透；山顶风大，防风外套必带。</div>
+  <div class="gal"><img src="img/omuroyama.jpg" alt="大室山火山口环步道与富士山"><img src="img/komuroyama.jpg" alt="小室山与山顶缆椅"></div>
+  <div class="meal"><b>午餐</b>：伊豆高原站周边——海鲜丼或荞麦面，人均约 人民币 63–83（日元 1,500–2,000）。</div>
+  <div><b class="t">下午 · 二选一</b>（出发前拍板，不用现在定）：
+    <div style="margin:6px 0"><b>水豚版</b>：13:30 伊豆仙人掌动物园<b>水豚泡汤</b>假期场（冬季限定，今年季 2026-11-21 至 2027-04-04，假期场次 10:30 / 13:30）→ 之后城崎海岸只走<b>门胁吊桥</b>精华段。</div>
+    <div style="margin:6px 0"><b>徒步版</b>：城崎海岸全程徒步——门胁吊桥 → 半四郎落し → 桥立吊桥，约 5 公里 / 2.5–3 小时，柱状节理悬崖 + 松林 + 海蚀洞，是伊豆东海岸最精华的一段。只背小包。</div>
+  </div>
+  <div class="gal"><img src="img/capybara.jpg" alt="冬季限定的水豚泡汤"><img src="img/jogasaki.jpg" alt="城崎海岸吊桥与柱状节理悬崖"></div>
+  <div><b class="t">16:45 前后</b> 日落。往伊东站方向回撤。</div>
+  <div class="meal"><b>晚餐（伊东站前）</b>：伊东名物<b>金目鲷</b>——红烧（煮付け）或涮涮锅。元旦假期开门店不多，选定的店要提前订位。人均约 人民币 125–167（日元 3,000–4,000）。</div>
+  <div class="gal"><img src="img/kinmedai.jpg" alt="金目鲷红烧（煮付け）"></div>
+  <div class="move"><b>交通（回程）</b>：伊东 <b>19:13</b> 普通车 → 东京约 <b>21:30</b>；或晚一班 20:05 直达 → 约 22:20。坐普通车往返，3 人比踊り子省约 人民币 520（日元 12,500）。</div>
+</div>
+
+<div class="dayhead" id="d4"><span class="d">周日 1/3 · 购物 + 涩谷 SKY 日落</span><span class="w">购物全部集中在这一天</span></div>
+<div class="tl">
+  <div><b class="t">上午</b> 睡个懒觉（昨天回得晚），早午餐后开逛。</div>
+  <div><b class="t">下午</b> 新年初卖购物：<b>银座</b>（旗舰店 + 百货）或<b>涩谷</b>（年轻品牌 + 杂货），二选一为主场，买完回酒店放下——所有购物集中在这一天半，不拖着行李移动。</div>
+  <div><b class="t">16:00 左右</b> <b>涩谷 SKY</b> 入场：230 米露天屋顶，一张票连看日落（约 16:35）→ 蓝调时刻 → 夜景。票提前 14 天开售，<b>12 月 20 日 00:00（日本时间）抢 1/3 的日落场</b>，15:00 后入场票 人民币 142（日元 3,400）/人，入场带护照。</div>
+  <div class="gal"><img src="img/shibuyasky.jpg" alt="涩谷 SKY 屋顶层"></div>
+  <div class="meal"><b>晚餐</b>：涩谷或银座附近解决，早点休息。</div>
+</div>
+
+<div class="dayhead" id="d5"><span class="d">周一 1/4 · 须贺神社打卡 + 回程</span><span class="w">15:00 起飞，时间宽裕</span></div>
+<div class="tl">
+  <div><b class="t">上午</b> 睡到自然醒，退房寄存行李后去<b>四谷须贺神社</b>：只在参道那段红扶手楼梯拍照（《你的名字》结尾重逢的楼梯），<b>不参拜</b>，约 30 分钟。1/4 人潮已散，不用排队。</div>
+  <div class="gal"><img src="img/suga1.jpg" alt="须贺神社参道楼梯（红色扶手）"></div>
+  <div><b class="t">11:00 前</b> 回酒店取行李，最后补一轮伴手礼（东京站或机场买齐）。</div>
+  <div class="move"><b>交通</b>：<b>12:00 出发去羽田</b>（品川出发京急约 15 分钟；住得远预留 40 分钟），13:00 前到机场值机。</div>
+  <div><b class="t">15:00</b> 东京飞北京（以出票时间为准）。</div>
+</div>
+
+<h2 id="stay">住宿待选 <small>还没订——夫妻一间、侄子单独一间；以下为 2026-12-02/03 实查价，4 晚含税总价</small></h2>
+<div class="callout">
+<b>硬要求</b>：侄子自己睡一间。所以酒店按<b>两间房</b>算、Airbnb 按<b>两卧以上整套</b>算；三人间已排除。干净是硬门槛。选好一家告诉 Muse，再核床宽和入住细节后下单。
+</div>
+<h3>酒店（两间房 · Agoda）</h3>
+<div class="card">
+<table>
+<tr><th>酒店</th><th>位置</th><th class="num">4 晚总价</th><th>取消</th><th></th></tr>
+<tr><td><b>MINI HOUSE Tokyo South</b></td><td>蒲田</td><td class="num">人民币 3,638（日元 87,352）</td><td>不可退款</td><td><a href="https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&NumberOfAdults=3&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=51644767&currency=JPY">看房</a></td></tr>
+<tr><td><b>APA 大森站前</b></td><td>大森站前</td><td class="num">人民币 4,453（日元 106,938）</td><td>免费取消期已过</td><td><a href="https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&NumberOfAdults=3&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=12774085&currency=JPY">看房</a></td></tr>
+<tr><td><b>相铁 Fresa Inn 田町</b></td><td>田町站旁</td><td class="num">人民币 5,336（日元 128,124）</td><td>特殊条件</td><td><a href="https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&NumberOfAdults=3&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=478190&currency=JPY">看房</a></td></tr>
+<tr><td><b>APA 京急蒲田站前</b></td><td>京急蒲田站前，羽田直达</td><td class="num">人民币 5,519（日元 132,508）</td><td><b>免费取消到 12/31 当天</b></td><td><a href="https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&NumberOfAdults=3&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=22995345&currency=JPY">看房</a></td></tr>
+<tr><td><b>New Otani Inn Tokyo</b></td><td>大崎</td><td class="num">人民币 5,640（日元 135,400）</td><td>不可退款</td><td><a href="https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&NumberOfAdults=3&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=3276&currency=JPY">看房</a></td></tr>
+<tr><td><b>JAPT 五反田</b>（公寓式）</td><td>五反田</td><td class="num">人民币 7,484（日元 179,694）</td><td>免费取消</td><td><a href="https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&NumberOfAdults=3&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=78048014&currency=JPY">看房</a></td></tr>
+<tr><td><b>MYSTAYS PREMIER 大森</b></td><td>大森，Queen 房最宽敞</td><td class="num">人民币 9,014（日元 216,432）</td><td>免费取消期已过</td><td><a href="https://www.agoda.com/en-us/partners/partnersearch.aspx?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&NumberOfAdults=3&NumberOfChildren=0&NumberOfRooms=2&childages=&hid=398854&currency=JPY">看房</a></td></tr>
+</table>
+<p class="small">酒店的通病：APA 系床宽 140cm、房间约 11㎡，两个人睡偏挤；胜在省心、能退的有退路。</p>
+</div>
+<h3>Airbnb（整套 · 两卧起，链接为 .ie 域名）</h3>
+<div class="card">
+<table>
+<tr><th>房源</th><th>位置 / 睡位</th><th class="num">4 晚总价</th><th>取消</th><th></th></tr>
+<tr><td><b>大田区两卧（哥斯拉公园旁）</b> ⭐4.96 · 清洁 4.9</td><td>杂色站 10 分钟；两间卧室各双人床</td><td class="num">人民币 5,796（日元 139,178）</td><td>12/17 前免费</td><td><a href="https://www.airbnb.ie/rooms/1178745722778833988">看房</a></td></tr>
+<tr><td><b>洗足池两卧</b> ⭐4.93 · 清洁 4.9</td><td>车站 2 分钟；但池上线去羽田 45–50 分钟</td><td class="num">人民币 6,008（日元 144,259）</td><td>—</td><td><a href="https://www.airbnb.ie/rooms/1374379014119715640">看房</a></td></tr>
+<tr><td><b>新宿三卧</b> ⭐4.83 · 清洁 4.8</td><td>东新宿站 5 分钟</td><td class="num">人民币 6,563（日元 157,600）</td><td>24 小时后不可退</td><td><a href="https://www.airbnb.ie/rooms/806404556305337914">看房</a></td></tr>
+<tr><td><b>浅草新楼两卧</b> ⭐5.0 · 清洁 5.0</td><td>2026 年 9 月新开；浅草站步行 13–17 分钟、无电梯</td><td class="num">人民币 6,750（日元 162,070）</td><td>—</td><td><a href="https://www.airbnb.ie/rooms/1761315253248674338">看房</a></td></tr>
+<tr><td><b>蒲田 120㎡ 三卧（Sleep Mai）</b> ⭐4.88 · 清洁 4.8</td><td>莲沼站 1 分钟、蒲田站 7 分钟；3 卧 5 床 + 客厅</td><td class="num">人民币 7,165（日元 172,040）</td><td>12/26 前免费</td><td><a href="https://www.airbnb.ie/rooms/961147608137376961">看房</a></td></tr>
+<tr><td><b>杉并 4 卧独栋（西荻洼）</b> ⭐4.98 · 清洁 5.0</td><td>车站 5 分钟；每人一间还多一间</td><td class="num">人民币 8,105（日元 194,599）</td><td>12/26 前免费</td><td><a href="https://www.airbnb.ie/rooms/1346816276861928724">看房</a></td></tr>
+</table>
+<p class="small">Airbnb 胜在空间和客厅、深夜自助入住；港区（Minato）这档期基本无合格房源，已排除。取舍就一条：<b>要空间选 Airbnb，要省心能退选酒店</b>。</p>
+</div>
+
+<h2 id="tickets">抢票与订票时间点</h2>
+<div class="card">
 <ul>
-  <li><b>伊东住宿</b>：かめや楽寛 Booking 版（人民币 3,040，日元 72,622，最划算）/ Jalan 版（人民币 4,010，日元 95,760，含私汤+海景）/ K's House（人民币 4,490，日元 107,100，口碑最佳）/ Airbnb 别墅（人民币 2,970–6,420）— 见住宿一节</li>
-  <li><b>东京两晚</b>：酒店 2 间房（两个卫生间）vs Airbnb 整套（便宜、空间大、共用卫生间）— 12/31：五反田 Airbnb 人民币 1,973 或相铁 Fresa 田町人民币 2,841；1/3：涩谷 50㎡ 两居人民币 2,453 或 Cerulean 人民币 3,380 起</li>
-  <li><b>1/2 水豚 vs 徒步完整版</b>：见 1/2 的提示框</li>
+<li><b>住宿</b>：选定就订——跨年档房源只减不增</li>
+<li><b>12 月 20 日 00:00（日本时间）</b>：涩谷 SKY 1/3 日落场开售，抢 16:00 前后入场</li>
+<li><b>出发前</b>：伊东金目鲷晚餐订位（元旦假期开门店少）；水豚版/徒步版二选一拍板</li>
+<li><s>踊り子号抢票（原 12/1、12/3）</s>：已随方案改定<b>全部取消</b>，不用管了</li>
 </ul>
+</div>
 
-<footer>行程版本 v12（方案 A 定版 · 新增东京 Airbnb 对比）· 2026-11-20 更新 · 机票已出票；价格为 2026 年 11 月实查（汇率 100 日元 ≈ 人民币 4.19），订前会再复核 · 有修改意见随时更新本页</footer>
+<h2 id="sum">花费汇总 <small>3 位成人；住宿未定，单列</small></h2>
+<div class="card">
+<table>
+<tr><th>项目</th><th>说明</th><th class="num">金额</th></tr>
+<tr><td>伊豆往返交通</td><td>东京⇄伊东普通车往返 人民币 578（日元 13,860）+ 伊豆急行约 人民币 175（日元 4,200），3 人</td><td class="num">约 人民币 753</td></tr>
+<tr><td>涩谷 SKY</td><td>日元 3,400 × 3 人</td><td class="num">人民币 425（日元 10,200）</td></tr>
+<tr><td>羽田⇄酒店 + 市内交通</td><td>京急/单轨 + 山手线等，估算</td><td class="num">约 人民币 250（日元 6,000）</td></tr>
+<tr><td>大室山缆椅 + 仙人掌动物园</td><td>门票未复核，估算（选徒步版则无动物园一项）</td><td class="num">约 人民币 300</td></tr>
+<tr><td>餐饮</td><td>4 天 3 人，含伊东金目鲷一顿正餐，估算</td><td class="num">约 人民币 2,400</td></tr>
+<tr><td><b>住宿（待定）</b></td><td>短名单区间：酒店两间房 人民币 3,638–9,014 / Airbnb 整套 人民币 5,796–8,105</td><td class="num">待选</td></tr>
+<tr class="total"><td>已知项合计（不含住宿）</td><td></td><td class="num">约 人民币 4,128</td></tr>
+</table>
+<p class="small">机票已出票，不计入。购物不计入（1/3 自行掌握）。</p>
+</div>
 
+<div class="foot">行程版本 v13（2026-12-03 按 12/2 定案重做：东京连住 4 晚 + 伊豆一日往返）· 价格为 2026 年 12 月初实查/估算，订前复核 · 住宿选定后更新本页并补总价 · 有修改意见随时更新本页</div>
 </div>
 </body>
 </html>
