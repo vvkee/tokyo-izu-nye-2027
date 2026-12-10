@@ -5,234 +5,283 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>东京跨年行 2026.12.31–2027.1.4｜东京连住 + 伊豆一日往返</title>
 <style>
-  :root{--ink:#1f2430;--sub:#5b6472;--line:#e5e1d8;--bg:#faf8f4;--card:#fff;--accent:#b3402a;--accent2:#2a5d8a;--gold:#a87b1f;--ok:#2e7d4f;--warn:#b3402a}
+  :root{--ink:#20242c;--sub:#5c6470;--faint:#8a919c;--line:#e6e2d9;--bg:#faf8f3;--card:#fff;--accent:#b3402a;--accent2:#2a5d8a;--gold:#a87b1f}
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:15.5px}
-  .wrap{max-width:860px;margin:0 auto;padding:0 16px 64px}
-  header{padding:38px 0 8px}
-  h1{font-size:27px;line-height:1.35;letter-spacing:.5px}
+  body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:13px}
+  .wrap{max-width:1024px;margin:0 auto;padding:0 24px 56px}
+  header{padding:32px 0 4px}
+  h1{font-size:24px;line-height:1.4}
   h1 .thin{color:var(--accent)}
-  .meta{color:var(--sub);font-size:13.5px;margin-top:8px}
-  nav{position:sticky;top:0;background:rgba(250,248,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:9px 16px;z-index:9;margin:14px -16px 0;overflow-x:auto;white-space:nowrap}
-  nav a{color:var(--accent2);text-decoration:none;font-size:13.5px;margin-right:15px;font-weight:600}
-  h2{font-size:21px;margin:38px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
-  h2 small{font-size:13px;color:var(--sub);font-weight:400;margin-left:6px}
-  h3{font-size:16.5px;margin:20px 0 4px}
-  p{margin:6px 0}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0}
-  .callout{border-left:4px solid var(--gold);background:#fdf6e0;border-radius:0 10px 10px 0;padding:12px 16px;margin:12px 0}
-  .callout.red{border-color:var(--warn);background:#fdf0ec}
-  .callout.green{border-color:var(--ok);background:#edf7f1}
-  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
-  th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
-  th{color:var(--sub);font-weight:600;font-size:13px;background:#f6f3ec}
+  .meta{color:var(--sub);font-size:12.5px;margin-top:6px}
+  nav{position:sticky;top:0;background:rgba(250,248,243,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 24px;z-index:9;margin:12px -24px 0;overflow-x:auto;white-space:nowrap}
+  nav a{color:var(--accent2);text-decoration:none;font-size:12.5px;margin-right:14px;font-weight:600}
+  h2{font-size:18px;margin:32px 0 8px;padding-left:9px;border-left:3px solid var(--accent)}
+  h2 small{font-size:12px;color:var(--sub);font-weight:400;margin-left:6px}
+  p{margin:5px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+  .note{border-left:3px solid var(--gold);background:#fdf6e0;border-radius:0 8px 8px 0;padding:9px 13px;margin:10px 0}
+  table{width:100%;border-collapse:collapse;margin:8px 0;font-size:13px}
+  th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+  th{color:var(--sub);font-weight:600;font-size:12px;background:#f6f3ec}
   td.num,th.num{text-align:right;white-space:nowrap}
   .total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
-  .gal{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;scroll-snap-type:x mandatory}
-  .gal img{height:168px;width:auto;border-radius:9px;scroll-snap-align:start;flex:none;object-fit:cover}
-  .spot{margin:22px 0}
-  .tags{font-size:12.5px;color:var(--sub)}
-  .tag{display:inline-block;background:#f0ece2;border-radius:20px;padding:1px 9px;margin:2px 3px 2px 0;font-size:12px;color:#6b5d3f}
-  .tag.blue{background:#e7eef5;color:#33536e}.tag.red{background:#f9e8e3;color:#8c3a28}.tag.green{background:#e6f2ea;color:#2e6b47}.tag.money{background:#fdf3d7;color:#7a5c10}
-  ul{margin:6px 0 6px 20px}
-  li{margin:3px 0}
-  .dayhead{display:flex;align-items:baseline;gap:10px;margin-top:32px;flex-wrap:wrap}
-  .dayhead .d{font-size:20px;font-weight:700}
-  .dayhead .w{color:var(--sub);font-size:13.5px}
-  .tl{border-left:2px solid var(--line);margin:10px 0 4px 6px;padding-left:16px}
-  .tl div{margin:8px 0}
-  .tl b.t{color:var(--accent2);font-variant-numeric:tabular-nums}
-  .move{background:#f2f6fa;border:1px solid #dde7f0;border-radius:9px;padding:8px 12px;font-size:14px}
-  .meal{background:#fdfaf2;border:1px solid #eee3c8;border-radius:9px;padding:10px 14px;font-size:14.5px}
-  .meal .opt{margin:6px 0}
-  .meal .opt b{color:#7a5c10}
-  .menu{background:#fff;border:1px solid var(--line);border-radius:9px;padding:10px 14px;margin:8px 0;font-size:14px}
-  .menu table{margin:6px 0}
-  .menu td.p,.menu th.p{text-align:right;white-space:nowrap}
-  .small{font-size:13px;color:var(--sub)}
-  .foot{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);color:var(--sub);font-size:12.5px}
-  @media (max-width:560px){.gal img{height:132px}h1{font-size:23px}}
+  .gal{display:flex;gap:8px;overflow-x:auto;padding:6px 0 2px;scroll-snap-type:x mandatory}
+  .gal img{height:150px;width:auto;border-radius:8px;scroll-snap-align:start;flex:none;object-fit:cover}
+  ul{margin:5px 0 5px 18px}
+  li{margin:2px 0}
+  .glance{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:12px 0}
+  .glance .g{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .glance .g b.d{display:block;font-size:13px}
+  .glance .g span.w{color:var(--sub);font-size:11.5px}
+  .glance .g p{font-size:12.5px;margin-top:4px}
+  .lesson{margin:6px 0}
+  .lesson b{color:var(--accent2)}
+  .dayhead{display:flex;align-items:baseline;gap:10px;margin-top:28px;flex-wrap:wrap}
+  .dayhead .d{font-size:17px;font-weight:700}
+  .dayhead .w{color:var(--sub);font-size:12.5px}
+  .tl{margin:10px 0 4px}
+  .ev{display:flex;gap:12px;margin:9px 0}
+  .ev .tt{flex:0 0 58px;text-align:right;font-weight:700;color:var(--accent2);font-variant-numeric:tabular-nums;padding-top:1px}
+  .ev .tx{flex:1;border-left:2px solid var(--line);padding-left:14px;position:relative}
+  .ev .tx::before{content:"";position:absolute;left:-5px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid var(--accent2)}
+  .ev.mv .tx{background:#f2f6fa;border:1px solid #dde7f0;border-radius:8px;padding:8px 12px}
+  .ev.mv .tx::before{display:none}
+  .route{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700}
+  .route .rp{color:var(--sub);font-weight:400;white-space:nowrap}
+  .steps{list-style:none;margin:7px 0 0}
+  .steps li{margin:3px 0}
+  .steps .k{color:var(--faint);font-size:12px}
+  .small{font-size:12px;color:var(--sub)}
+  .foot{margin-top:36px;padding-top:12px;border-top:1px solid var(--line);color:var(--sub);font-size:11.5px}
+  @media (max-width:760px){.glance{grid-template-columns:1fr 1fr}.gal img{height:120px}.ev .tt{flex-basis:48px}}
+  @media (max-width:480px){.glance{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
   <h1>东京跨年行 <span class="thin">2026.12.31 – 2027.1.4</span></h1>
-  <div class="meta">3 位成人（Qi + 妻子 + 妻子的侄子），<b>不带娃</b>｜12/31 下午北京飞、东京时间 21:30 落地羽田 → 1/4 15:00 东京飞回北京｜结构：<b>东京连住 4 晚 + 1/2 伊豆一日往返</b>（2026-12-02 定案）｜住宿：<b>已定：相铁 Fresa Inn 田町</b>（2 间房，4 晚，后付档人民币 6,262，现付最便宜 6,174；未下单，见「住宿（已定）」一节）｜行程已定版（2026-12-10）：1/2 水豚版、1/3 银座 + 秋叶原、伊东晚餐入船 19:00｜已按 12/7 京都回顾的教训修订（见「京都教训」一节）</div>
-  <div class="meta">金额格式：人民币 xxx（日元 xxx），按 日元 100 ≈ 人民币 4.17 换算；标「约」的为估算，订前复核。购物集中在 1/3，不拖行李换城。交通时间均为 2026-12-10 在 Jorudan / 小田急官网实查（日本时间），站台号以站内显示为准。</div>
+  <div class="meta">3 位成人（Qi + 妻子 + 妻子的侄子），不带娃 · 12/31 下午北京飞、东京时间 21:30 落地羽田 → 1/4 15:00 飞回北京 · 东京连住 4 晚 + 1/2 伊豆一日往返</div>
+  <div class="meta">住宿已定：相铁 Fresa Inn 田町（2 间房，4 晚，后付档 人民币 6,262，未下单）· 全部合计约 人民币 11,747 · 1 月上旬东京白天约 5–10°C，伊豆海风大，带防风外套</div>
 </header>
 <nav>
-  <a href="#points">定版要点</a><a href="#lessons">京都教训</a><a href="#d1">12/31</a><a href="#d2">1/1</a><a href="#d3">1/2 伊豆</a><a href="#d4">1/3</a><a href="#d5">1/4</a><a href="#stay">住宿（已定）</a><a href="#tickets">订票时间点</a><a href="#sum">花费汇总</a>
+  <a href="#glance">一眼看完</a><a href="#lessons">京都教训</a><a href="#d1">12/31</a><a href="#d2">1/1</a><a href="#d3">1/2 伊豆</a><a href="#d4">1/3</a><a href="#d5">1/4</a><a href="#stay">住宿</a><a href="#todo">出发前</a><a href="#sum">花费</a>
 </nav>
 
-<h2 id="points">定版要点 <small>2026-12-10 定版：酒店、1/2 分叉、1/3 主场、晚餐全部拍板</small></h2>
-<div class="callout green">
-<b>本版结构</b>：东京连住 4 晚不挪窝，基地是<b>田町相铁 Fresa Inn</b>（山手线，田町站东口步行 4 分钟）；1/2 伊豆一日往返——早上 5:25 从酒店出发、晚上约 22:30 回，坐<b>普通车</b>（踊り子特急最早 8:00 发、最晚 17:59 从伊东回，跟早出晚归对不上，已弃用）。伊东不住宿，原伊东旅馆候选全部作废；1/1 南下、1/3 回程的踊り子抢票也全部取消。
+<h2 id="glance">一眼看完</h2>
+<div class="glance">
+  <div class="g"><b class="d">12/31 周四</b><span class="w">抵达</span><p>21:30 落地羽田，单轨 + 山手线，约 23:00 到酒店</p></div>
+  <div class="g"><b class="d">1/1 周五</b><span class="w">箱根一日游</span><p>7:00 起，10:00 罗曼史，11:21 到汤本；18:45 回，约 20:40 到酒店</p></div>
+  <div class="g"><b class="d">1/2 周六</b><span class="w">伊豆一日往返</span><p>5:25 出发，大室山 → 13:30 水豚 → 入船 19:00 晚餐；20:05 回，约 22:30 到酒店</p></div>
+  <div class="g"><b class="d">1/3 周日</b><span class="w">购物日</span><p>银座 + 秋叶原。8:00 起，购物 + 伴手礼</p></div>
+  <div class="g"><b class="d">1/4 周一</b><span class="w">回程</span><p>须贺神社楼梯拍照，12:00 去羽田，15:00 飞北京</p></div>
 </div>
-<div class="card">
-<ul>
-<li><b>12/31 周四</b>：21:30 落地羽田，单轨 + 山手线约 23:00 到酒店（单轨末班 00:06，别拖到 23:30 之后出关）。可选轻量跨年：酒店步行约 15 分钟到芝公园远观东京塔。</li>
-<li><b>1/1 周五</b>：元旦——<b>箱根一日游</b>：<b>7:00 起床</b>、便利店买早餐，8:45 左右从酒店出发，罗曼史 <b>Super Hakone 9 号 10:00</b> 新宿 → 汤本 11:21 → 登山电车 → 彫刻の森美術館 → 罗普韦大涌谷 → 海贼船芦ノ湖（元旦都正常营业），汤本吃晚饭、<b>18:45 罗曼史箱根 28 号</b>回新宿，约 20:40 到酒店。箱根神社不去（初诣人多）</li>
-<li><b>1/2 周六</b>：伊豆一日往返——<b>水豚版已定</b>：大室山 → 午餐 → 13:30 水豚泡汤 → 门胁吊桥精华段 → 日落 → <b>入船 19:00 金目鲷晚餐</b>（已确认 1/2 可订，待订位）→ 20:05 回程，约 22:30 到酒店</li>
-<li><b>1/3 周日</b>：<b>银座 + 秋叶原双主场已定</b>（田町过去 7 分钟到有乐町；银座逛完坐山手线 3 站到秋叶原），全天购物、不用赶固定时间（涩谷 SKY 已取消），晚上把伴手礼买齐</li>
-<li><b>1/4 周一</b>：须贺神社《你的名字》楼梯拍照（只拍照、不参拜）→ 12:00 出发去羽田，约 12:22 到 T3 → 15:00 飞北京</li>
-<li><b>不排</b>：晴空塔（Qi 2017 年去过）、teamLab（已取消）</li>
-</ul>
-<p class="small">天气：出发还远，先记气候常态——东京 1 月上旬白天约 5–10°C、夜间接近 0°C，晴天多、空气干冷；伊豆高原海风大，体感再低 2–3°C，大室山山顶要带防风外套。1 月是全年看富士山概率最高的季节。出发前一周再拉预报复核更新本页。</p>
-</div>
+<p class="small">不排：晴空塔（2017 年去过）、teamLab。　不带娃：成人节奏，无推车、无午睡、无 21 点就寝线。</p>
 
-<h2 id="lessons">京都教训 → 本行程的改法 <small>2026-12-07 按京都回顾修订，不带娃、成人节奏</small></h2>
+<h2 id="lessons">京都教训 → 本行程的改法</h2>
 <div class="card">
-<p>京都四条教训，直接落到东京：</p>
-<table>
-<tr><th>京都的教训</th><th>东京的改法（已定版）</th></tr>
-<tr><td>酒店不在鸭川附近，第一天下午浪费了</td><td><b>住宿选址看“活动半径”，不只看去机场方不方便。</b>最后定的是<b>田町</b>：山手线到新宿 24 分钟、到银座（有乐町）7 分钟、羽田单轨 28 分钟，三边都不远，是折中里最均衡的。蒲田 / 大森最便宜但每天去市区多 30–40 分钟车，已排除。</td></tr>
-<tr><td>琉璃光院没去成——固定时间的票和当天主行程抢时间</td><td><b>1/2 伊豆：水豚版已定，徒步版放弃。</b>13:30 水豚场 + 门胁吊桥精华段，不叠加全程徒步。金目鲷晚餐订 19:00，留足日落后的缓冲。</td></tr>
-<tr><td>第三天很完美：单区域 + 天气窗口 + 下午购物</td><td><b>1/3 照这个打法：银座 + 秋叶原双主场，</b>上午正常起床，银座逛到傍晚、买齐伴手礼，傍晚再去秋叶原（山手线 3 站）看电器 / 动漫 / 复古游戏，晚餐在秋叶原解决。涩谷 SKY 日落已取消（2026-12-08），当天没有固定时间票，不用赶场。</td></tr>
-<tr><td>返程日一天都在赶车，14:00 的航班上午就没了</td><td><b>1/4 的 15:00 航班同样只剩一个短上午。</b>只排须贺神社楼梯拍照（30 分钟）这一件事；伴手礼 1/3 晚上在银座买齐，返程日不加行程。12:00 准时出发去羽田。</td></tr>
-</table>
-<p><b>不带娃的变化：</b>无推车、无午睡、无 21 点就寝线——1/2 早 5:25 出发和 22:30 回来都可行；1/3 可以逛到更晚；餐厅不用考虑儿童椅，拉面柜台、站着吃的店都能去；行李轻。但“返程日上午短”这条和带娃无关，照样成立。</p>
+  <p class="lesson"><b>酒店不在鸭川附近，第一天下午浪费了</b> → 住宿看活动半径：田町到新宿 24 分钟、银座 7 分钟、羽田 28 分钟。</p>
+  <p class="lesson"><b>固定时间的票和主行程抢时间</b> → 1/2 只选水豚版，不叠加全程徒步。</p>
+  <p class="lesson"><b>第三天很完美：单区域 + 天气窗口 + 下午购物</b> → 1/3 照这个打法：银座 + 秋叶原。</p>
+  <p class="lesson"><b>返程日一天都在赶车</b> → 1/4 只排须贺神社拍照 30 分钟，伴手礼 1/3 晚上买齐。</p>
 </div>
-
-<h2>逐日行程 <small>交通段用蓝框、吃饭段用黄框，钱标在发生的那一步；每段都按“进站口 → 指示牌 → 站台 → 方向 → 几站 → 下车站 → 出口”写</small></h2>
 
 <div class="dayhead" id="d1"><span class="d">周四 12/31 · 抵达 + 跨年夜</span><span class="w">落地日，只解决睡觉</span></div>
 <div class="tl">
-  <div><b class="t">21:30</b> 落地羽田机场（国际线 T3）。出关 + 取行李约 40–60 分钟，约 22:30 出来。</div>
-  <div class="move"><b>交通：羽田 → 酒店（约 30 分钟，人民币 28（日元 680）/人）</b><br>
-  ① 出关后跟着站内 <b>Tokyo Monorail / 东京单轨电车</b> 指示牌走到 T3 单轨站（站内有中文指示）。<br>
-  ② 乘<b>单轨电车（往浜松町方向）</b>，约 22:30 发车，约 25 分钟到<b>浜松町</b>（T1 站实查 22:32 发、22:55 到，T3 早约 2 分钟；站台看站内发车显示屏）。<br>
-  ③ 浜松町站内跟着 <b>JR 线</b> 指示牌换乘，乘<b>京滨东北线（往大船方向）</b>或<b>山手线（往品川方向）</b>，<b>1 站、2 分钟</b>到<b>田町</b>（如 22:58–23:00）。<br>
-  ④ 田町站走<b>东口（芝浦口）</b>出站，左转直行，第 3 条街（御田通り）左转、沿右侧走，第 4 条街右转，经过全家、芝浦公园在左手边，酒店就在眼前（本馆；别馆过信号灯左转）。步行 <b>4 分钟</b>，约 <b>23:00</b> 到酒店。前台 24 小时，23 点多入住不用提前通知（半夜 0 点后到才需要提前说）。</div>
-  <div class="callout red"><b>末班注意（实查）：单轨电车没有通宵运行</b>——12/31 末班 00:06 发（到浜松町 00:26），00:06–05:05 之间没车。21:30 落地、22:30 出关完全赶得上，不用慌；只有出关拖到 23:30 之后才需要改走京急线（T3 乘快特/急行 → 品川约 25 分钟，再换山手线 1 站到田町；末班 23:42 发）或打车（约 25 分钟）。</div>
-  <div><b class="t">可选</b> 轻量跨年（不累才去）：酒店步行约 15 分钟到<b>芝公园</b>，远观东京塔跨年亮灯，吃一碗跨年荞麦面再回；累了直接睡——1/1 有一整天安排，不勉强。</div>
-  <div class="gal"><img src="img/tokyotower.jpg" alt="芝公园步道尽头的东京塔夜景"></div>
+  <div class="ev"><span class="tt">21:30</span><div class="tx">落地羽田（国际线 T3）。出关 + 取行李约 40–60 分钟，约 22:30 出来。</div></div>
+  <div class="ev mv"><span class="tt">22:30</span><div class="tx">
+    <div class="route"><span>羽田 T3 → 田町</span><span class="rp">约 30 分钟 · 人民币 28（日元 680）/人</span></div>
+    <ul class="steps">
+      <li>出关后跟着站内 <b>Tokyo Monorail / 东京单轨电车</b> 指示牌走到 T3 单轨站</li>
+      <li>乘<b>单轨电车（往浜松町方向）</b>，约 22:30 发，约 25 分钟到浜松町（T1 站实查 22:32 发、22:55 到，T3 早约 2 分钟；站台看站内发车显示屏）</li>
+      <li>浜松町站内跟着 <b>JR 线</b> 指示牌换乘，乘<b>京滨东北线（往大船方向）</b>或<b>山手线（往品川方向）</b>，<b>1 站、2 分钟</b>到田町（如 22:58–23:00）</li>
+      <li>田町站走<b>东口（芝浦口）</b>出站，左转直行，第 3 条街（御田通り）左转、沿右侧走，第 4 条街右转，经过全家、芝浦公园在左手边，酒店就在眼前（本馆；别馆过信号灯左转）。步行 <b>4 分钟</b>，约 <b>23:00</b> 到酒店。前台 24 小时，23 点多入住不用提前通知（0 点后到才需要提前说）</li>
+    </ul>
+  </div></div>
+</div>
+<div class="note"><b>单轨电车没有通宵运行</b>——12/31 末班 00:06 发（到浜松町 00:26），00:06–05:05 之间没车。21:30 落地、22:30 出关完全赶得上；只有出关拖到 23:30 之后才改走京急线（T3 乘快特/急行 → 品川约 25 分钟，再换山手线 1 站到田町；末班 23:42 发）或打车（约 25 分钟）。</div>
+<div class="tl">
+  <div class="ev"><span class="tt">可选</span><div class="tx">轻量跨年（不累才去）：酒店步行约 15 分钟到<b>芝公园</b>，远观东京塔跨年亮灯，吃一碗跨年荞麦面再回；累了直接睡。</div></div>
+</div>
+<div class="gal"><img src="img/tokyotower.jpg" alt="芝公园步道尽头的东京塔夜景"></div>
+
+<div class="dayhead" id="d2"><span class="d">周五 1/1 · 箱根一日游</span><span class="w">约 20:40 回酒店</span></div>
+<div class="tl">
+  <div class="ev"><span class="tt">07:00</span><div class="tx">起床，楼下全家买点早餐应付（酒店自助 1,980/人不用吃）。</div></div>
+  <div class="ev mv"><span class="tt">08:45</span><div class="tx">
+    <div class="route"><span>酒店 → 新宿</span><span class="rp">约 30 分钟 · 人民币 11（日元 260）/人</span></div>
+    <ul class="steps">
+      <li>8:45 左右从酒店出发，步行 4 分钟到田町站</li>
+      <li>田町站内看 <b>山手线（往品川 / 涩谷 / 新宿方向，外环）</b>指示牌上站台，乘山手线，<b>10 站、24 分钟</b>（高轮 Gateway → 品川 → 大崎 → 五反田 → 目黑 → 惠比寿 → 涩谷 → 原宿 → 代代木）到<b>新宿</b>，约 09:15 到</li>
+      <li>新宿站内跟着 <b>Odakyu Line / 小田急线</b> 指示牌走，到小田急站台（看站内发车显示屏确认站台）；先在小田急窗口买<b>箱根フリーパス 2 日券</b>（新宿出发 7,100 日元/人，含小田急往返 + 箱根区内交通乗り放題）</li>
+    </ul>
+  </div></div>
+  <div class="ev"><span class="tt">10:00</span><div class="tx">小田急<b>罗曼史 Super Hakone 9 号</b>新宿 → 箱根汤本，<b>11:21 到</b>（81 分钟；特急券 1,200 日元/人/程，网上 1,150，另付；フリーパス只含普通车费部分）。备选：箱根 11 号 10:25 → 12:07、箱根 13 号 11:00 → 12:25。</div></div>
+</div>
+<div class="gal"><img src="img/hakone-yumoto.jpg" alt="箱根汤本站，登山电车站台"></div>
+<div class="tl">
+  <div class="ev"><span class="tt">11:30</span><div class="tx">箱根登山电车 汤本 → 强罗（约 40 分钟）。</div></div>
+  <div class="ev"><span class="tt">12:15</span><div class="tx"><b>彫刻の森美術館</b>（到 13:45）：户外雕塑公园 + 毕加索馆 + 园内免费足汤。9:00–17:00，<b>年中无休、元旦也开</b>；成人 2,000 日元/人（网上 1,800，持箱根フリーパス减 100）。</div></div>
+</div>
+<div class="gal"><img src="img/hakone-tozan.jpg" alt="箱根登山电车，红色车厢穿行山间"><img src="img/hakone-museum.jpg" alt="彫刻の森美術館，彩绘玻璃塔"></div>
+<div class="tl">
+  <div class="ev"><span class="tt">13:45</span><div class="tx">登山缆车 强罗 → 早云山 → <b>箱根罗普韦</b> → <b>大涌谷</b>（停 15 分钟，看喷烟、吃黑鸡蛋）→ <b>桃源台</b>（到 14:50）。12–1 月缆车 9:00–16:15；元旦全区段正常运行，强风/火山气可能临时停运，当天看运行信息。</div></div>
+  <div class="ev"><span class="tt">15:40</span><div class="tx"><b>海贼船</b> 桃源台 → 元箱根（25–40 分钟；冬季末班 桃源台 16:15 发）。湖上晴天可见富士山，1 月是全年概率最高的季节。</div></div>
+</div>
+<div class="gal"><img src="img/hakone-owakudani.jpg" alt="大涌谷喷烟火山谷"><img src="img/hakone-lakeashi.jpg" alt="芦ノ湖海贼船与富士山"></div>
+<div class="tl">
+  <div class="ev"><span class="tt">16:30</span><div class="tx">元箱根湖边散步，<b>不去箱根神社</b>（初诣人多）；巴士回汤本（约 45 分钟，初诣季湖边公路可能堵车，留足 1 小时）。</div></div>
+  <div class="ev"><span class="tt">17:30</span><div class="tx">晚餐：汤本简单吃一顿（拉面/荞麦面）。</div></div>
+  <div class="ev mv"><span class="tt">18:45</span><div class="tx">
+    <div class="route"><span>汤本 → 新宿</span><span class="rp">罗曼史箱根 28 号 · 20:10 到</span></div>
+    <ul class="steps">
+      <li>18:45 罗曼史箱根 28 号汤本 → 新宿 20:10 到（没有 19:00 那班，18:45 是最接近 19:00 的一班；再晚是 19:52 的箱根 74 号，21:25 才到新宿）</li>
+      <li>新宿换山手线，约 20:40 到酒店睡觉——明天 5:25 出发去伊豆</li>
+    </ul>
+  </div></div>
+</div>
+<p class="small">备选：万一箱根缆车停运，改去轻井泽（奥特莱斯元旦 9:00–20:00 营业）。</p>
+
+<div class="dayhead" id="d3"><span class="d">周六 1/2 · 伊豆一日往返</span><span class="w">全程普通车，早出晚归</span></div>
+<div class="tl">
+  <div class="ev"><span class="tt">05:25</span><div class="tx">从酒店出发。早餐：前一晚在酒店旁边的全家买好饭团 / 三明治，带上车吃。</div></div>
+  <div class="ev mv"><span class="tt">05:34</span><div class="tx">
+    <div class="route"><span>田町 → 伊豆高原</span><span class="rp">3 小时 37 分 · 人民币 142（日元 3,400）/人</span></div>
+    <ul class="steps">
+      <li><span class="k">田町站 4 号站台</span> · 乘山手线（往东京方向，内环）05:34 发，4 站、9 分钟（浜松町 → 新桥 → 有乐町）到东京站 05:43</li>
+      <li><span class="k">东京站 20 号站台</span> · 乘东海道线普通车（往热海方向）06:10 发，109 分钟到热海 07:59（人民币 87（日元 2,090）/人）</li>
+      <li><span class="k">热海站 5 号站台</span> · 乘伊东线（往伊东方向）08:26 发，23 分钟到伊东 08:49（人民币 29（日元 700）/人）</li>
+      <li><span class="k">伊东站 5 号站台</span> · 换乘只有 1 分钟，下车就往对面站台走，乘伊豆急行线（往伊豆急下田方向）08:50 发，21 分钟到伊豆高原 09:11（人民币 25（日元 610）/人）</li>
+    </ul>
+  </div></div>
+  <div class="ev"><span class="tt">09:30</span><div class="tx"><b>大室山</b>：缆椅开门后不久上山，避开 20–30 分钟排队。山顶火山口环形步道约 1 公里、40 分钟走完，碗状火山口 + 富士山 + 相模湾同框。1 月山色偏枯，胜在视野通透；山顶风大，防风外套必带。</div></div>
+</div>
+<div class="gal"><img src="img/omuroyama.jpg" alt="大室山火山口环步道与富士山"><img src="img/komuroyama.jpg" alt="小室山与山顶缆椅"></div>
+<div class="tl">
+  <div class="ev"><span class="tt">12:00</span><div class="tx">午餐：伊豆高原站周边——海鲜丼或荞麦面，人均约 人民币 63–83（日元 1,500–2,000）。</div></div>
+  <div class="ev"><span class="tt">13:30</span><div class="tx"><b>伊豆仙人掌动物园 水豚泡汤</b>假期场（冬季限定，2026-11-21 至 2027-04-04，假期场次 10:30 / 13:30）。</div></div>
+  <div class="ev"><span class="tt">14:30</span><div class="tx">城崎海岸只走<b>门胁吊桥</b>精华段（到 15:30；从伊豆高原站坐车/巴士到城崎海岸站一带，吊桥 + 柱状节理悬崖）。</div></div>
+</div>
+<div class="gal"><img src="img/capybara.jpg" alt="冬季限定的水豚泡汤"><img src="img/jogasaki.jpg" alt="城崎海岸吊桥与柱状节理悬崖"></div>
+<div class="tl">
+  <div class="ev"><span class="tt">16:45</span><div class="tx">日落（在海岸看完日落再往伊东站方向回撤）。</div></div>
+  <div class="ev"><span class="tt">19:00</span><div class="tx"><b>晚餐 · 入船 伊東駅前店</b>——伊东站步行 1 分钟（116 米），寿司 / 海鲜。招牌<b>金目鲷の煮付け定食 日元 5,580/人</b>（单点煮付け 4,990；另有刺身 3,300、金目鲷丼 4,780）。Tabelog 晚餐预算 日元 5,000–5,999/人；周六营业 10:30–22:00（最后点单 21:30），无固定休息日，2027 年 1 月预约日历显示 1/2 可订、19:00 有位（3 人，2026-12-10 实查；无单独元旦营业公告，临近再复核）。订位：<a href="https://tabelog.com/shizuoka/A2205/A220503/22016014/">Tabelog 在线订</a>，或电话 050-5596-8528 / 直拨 0557-36-5711。地址：静冈县伊东市汤川 1-16-10，汤川温泉会馆 1F。备选：<b>まるたか</b>（伊东站步行 2 分钟，刺身付き金目鲷の黒潮煮定食 日元 2,960），官网称年中无休、晚餐 17:00–23:00，但不接受订位、1/2 当晚未单独核实，只能 17:00 开门去排队。</div></div>
+</div>
+<div class="gal"><img src="img/kinmedai.jpg" alt="金目鲷红烧（煮付け）"></div>
+<div class="tl">
+  <div class="ev mv"><span class="tt">20:05</span><div class="tx">
+    <div class="route"><span>伊东 → 田町</span><span class="rp">约 2 小时 25 分 · 人民币 101（日元 2,420）/人</span></div>
+    <ul class="steps">
+      <li><span class="k">伊东站 5 号站台</span> · 乘伊东线 20:05 发，25 分钟到热海 20:30</li>
+      <li><span class="k">热海站 20 号站台</span> · 乘东海道线（往东京方向）20:35 发，到东京站 22:19（伊东 → 东京全程人民币 101（日元 2,420）/人，含热海换乘）</li>
+      <li>东京站乘京滨东北线（往大船方向）或山手线，4 站、约 8 分钟到田町，约 22:30 到酒店</li>
+      <li>早一班备选：伊东 19:13 发 → 热海 19:37 → 东海道线 19:42 → 东京 21:28 → 田町约 21:37（晚餐 17:30 吃完才能赶上这班）</li>
+      <li>两班回程都要在热海换乘，没有伊东直达东京的普通车；新干线（热海 → 东京约 45 分钟）能提前约 40 分钟到，但 3 人要多花约 人民币 320（日元 7,700），没必要</li>
+    </ul>
+  </div></div>
 </div>
 
-<div class="dayhead" id="d2"><span class="d">周五 1/1 · 箱根一日游</span><span class="w">小镇 + 山湖线；约 20:40 回酒店</span></div>
+<div class="dayhead" id="d4"><span class="d">周日 1/3 · 购物日（银座 + 秋叶原）</span><span class="w">购物全部集中在这一天</span></div>
 <div class="tl">
-  <div class="move"><b>交通：酒店 → 新宿（约 30 分钟，人民币 11（日元 260）/人）</b><br>
-  ① <b>7:00 起床</b>，楼下全家买点早餐应付（酒店自助 1,980/人不用吃），<b>8:45 左右</b>从酒店出发，步行 4 分钟到田町站。<br>
-  ② 田町站内看 <b>山手线（往品川 / 涩谷 / 新宿方向，外环）</b>指示牌上站台，乘山手线，<b>10 站、24 分钟</b>（高轮 Gateway → 品川 → 大崎 → 五反田 → 目黑 → 惠比寿 → 涩谷 → 原宿 → 代代木）到<b>新宿</b>，约 09:15 到。<br>
-  ③ 新宿站内跟着 <b>Odakyu Line / 小田急线</b> 指示牌走，到小田急站台（看站内发车显示屏确认站台）。先在小田急窗口买<b>箱根フリーパス 2 日券</b>（新宿出发 7,100 日元/人，含小田急往返 + 箱根区内交通乗り放題）。</div>
-  <div><b class="t">10:00</b> 小田急<b>罗曼史 Super Hakone 9 号</b>新宿 → 箱根汤本，<b>11:21 到</b>（81 分钟；特急券 1,200 日元/人/程，网上 1,150，另付；フリーパス只含普通车费部分）。7 点起床就是为了赶这班——比原来 10:25 的箱根 11 号早 46 分钟到汤本，美术馆和大涌谷都不用赶。备选：箱根 11 号 10:25 → 12:07、箱根 13 号 11:00 → 12:25。</div>
-  <div class="gal"><img src="img/hakone-yumoto.jpg" alt="箱根汤本站，登山电车站台"></div>
-  <div><b class="t">11:30–12:10</b> 箱根登山电车 汤本 → 强罗（约 40 分钟）。</div>
-  <div><b class="t">12:15–13:45</b> <b>彫刻の森美術館</b>：户外雕塑公园 + 毕加索馆 + 园内免费足汤。9:00–17:00，<b>年中无休、元旦也开</b>；成人 2,000 日元/人（网上 1,800，持箱根フリーパス减 100）。</div>
-  <div class="gal"><img src="img/hakone-tozan.jpg" alt="箱根登山电车，红色车厢穿行山间"><img src="img/hakone-museum.jpg" alt="彫刻の森美術館，彩绘玻璃塔"></div>
-  <div><b class="t">13:45–14:50</b> 登山缆车 强罗 → 早云山 → <b>箱根罗普韦</b> → <b>大涌谷</b>（停 15 分钟，看喷烟、吃黑鸡蛋）→ <b>桃源台</b>。12–1 月缆车 9:00–16:15；元旦全区段正常运行（前后两段定期检修都不在 1/1），强风/火山气可能临时停运，当天看运行信息。</div>
-  <div><b class="t">15:40</b> <b>海贼船</b> 桃源台 → 元箱根（25–40 分钟；冬季末班 桃源台 16:15 发）。湖上晴天可见富士山，1 月是全年概率最高的季节。</div>
-  <div class="gal"><img src="img/hakone-owakudani.jpg" alt="大涌谷喷烟火山谷"><img src="img/hakone-lakeashi.jpg" alt="芦ノ湖海贼船与富士山"></div>
-  <div><b class="t">16:30 左右</b> 元箱根湖边散步，<b>不去箱根神社</b>（初诣人多）；巴士回汤本（约 45 分钟，初诣季湖边公路可能堵车，留足 1 小时）。</div>
-  <div class="meal"><b>晚餐</b>：汤本吃晚饭（17:30–18:30，简单吃一顿，拉面/荞麦面都行）；<b>18:45 罗曼史箱根 28 号</b>汤本 → 新宿 <b>20:10 到</b>（<b>注意：没有 19:00 那班</b>，18:45 是最接近 19:00 的一班；再晚是 19:52 的箱根 74 号，21:25 才到新宿）。新宿换山手线，约 <b>20:40 到酒店睡觉</b>——明天 5:25 出发去伊豆。交通用<b>箱根フリーパス 2 日券</b>（新宿出发 7,100 日元/人；单买散票约 8,340 日元/人，通票更划算）。</div>
-  <p class="small"><b>备选 / 排除：</b>备选是<b>轻井泽</b>——奥特莱斯元旦 9:00–20:00 营业 + 旧轻井泽银座街，新干线东京往返约 65 分钟/程；但 3 人往返车费约 人民币 1,375、1 月多雪寒冷，且奥特莱斯和 1/3 的购物重复。排除<b>小田原</b>：天守阁、SAMURAI 馆、NINJA 馆元旦都闭馆。</p>
-</div>
-
-<div class="dayhead" id="d3"><span class="d">周六 1/2 · 伊豆一日往返</span><span class="w">全程普通车，早出晚归，本行程体力峰值日；水豚版已定</span></div>
-<div class="tl">
-  <div class="move"><b>交通（去程）：田町 → 伊豆高原（3 小时 37 分，人民币 142（日元 3,400）/人）</b><br>
-  ① <b>5:25</b> 从酒店出发，步行 4 分钟到田町站。<br>
-  ② 田町站 <b>4 号站台</b>，乘<b>山手线（往东京方向，内环）05:34 发</b>，<b>4 站、9 分钟</b>（浜松町 → 新桥 → 有乐町）到<b>东京站 05:43</b>。<br>
-  ③ 东京站内跟着 <b>Tokaido Line / 东海道线</b> 指示牌换乘，到 <b>20 号站台</b>，乘<b>东海道线普通车（往热海方向）06:10 发</b>，<b>109 分钟</b>到<b>热海 07:59</b>（人民币 87（日元 2,090）/人；上一班是 05:40 发，06:10 是离 6 点最近的一班）。<br>
-  ④ 热海站 <b>5 号站台</b>，乘<b>伊东线（往伊东方向）08:26 发</b>，23 分钟到<b>伊东 08:49</b>（人民币 29（日元 700）/人）。<br>
-  ⑤ 伊东站换乘只有 <b>1 分钟</b>，下车就往对面 <b>5 号站台</b>走，乘<b>伊豆急行线（往伊豆急下田方向）08:50 发</b>，21 分钟到<b>伊豆高原 09:11</b>（人民币 25（日元 610）/人）。<b>注意：</b>原来写的“约 08:45 到伊豆高原”查无此班，实查是 09:11；更早一班链（田町 05:35 出发）08:30 到，但要 5 点半前出门，没必要。</div>
-  <div><b class="t">早餐</b>：前一晚在酒店旁边的全家买好饭团 / 三明治，带上车吃——5:25 出发，路上没时间坐下吃。</div>
-  <div><b class="t">09:30</b> <b>大室山</b>：缆椅开门后不久上山，避开 20–30 分钟排队。山顶火山口环形步道约 1 公里、40 分钟走完，碗状火山口 + 富士山 + 相模湾同框。1 月山色偏枯，胜在视野通透；山顶风大，防风外套必带。</div>
-  <div class="gal"><img src="img/omuroyama.jpg" alt="大室山火山口环步道与富士山"><img src="img/komuroyama.jpg" alt="小室山与山顶缆椅"></div>
-  <div class="meal"><b>午餐</b>：伊豆高原站周边——海鲜丼或荞麦面，人均约 人民币 63–83（日元 1,500–2,000）。</div>
-  <div><b class="t">13:30</b> <b>伊豆仙人掌动物园 水豚泡汤</b>假期场（冬季限定，2026-11-21 至 2027-04-04，假期场次 10:30 / 13:30）——<b>已定水豚版</b>，全程徒步版放弃。</div>
-  <div><b class="t">14:30–15:30</b> 城崎海岸只走<b>门胁吊桥</b>精华段（从伊豆高原站坐车/巴士到城崎海岸站一带，吊桥 + 柱状节理悬崖）。</div>
-  <div class="gal"><img src="img/capybara.jpg" alt="冬季限定的水豚泡汤"><img src="img/jogasaki.jpg" alt="城崎海岸吊桥与柱状节理悬崖"></div>
-  <div><b class="t">16:45 前后</b> 日落（在海岸看完日落再往伊东站方向回撤）。</div>
-  <div class="meal"><b>晚餐（伊东站前，19:00，已确认可订、待订位）</b>：<b>入船 伊東駅前店</b>——伊东站步行 1 分钟（116 米），寿司 / 海鲜。招牌是<b>金目鲷の煮付け定食 日元 5,580/人</b>（单点煮付け 4,990；另有刺身 3,300、金目鲷丼 4,780）。Tabelog 晚餐预算 日元 5,000–5,999/人；周六营业 10:30–22:00（最后点单 21:30），无固定休息日，2027 年 1 月预约日历显示 <b>1/2 可订、19:00 有位</b>（3 人，2026-12-10 实查；无单独元旦营业公告，临近再复核）。订位：<a href="https://tabelog.com/shizuoka/A2205/A220503/22016014/">Tabelog 在线订</a>，或电话 050-5596-8528（Tabelog 订位线）/ 直拨 0557-36-5711。地址：静冈县伊东市汤川 1-16-10，汤川温泉会馆 1F。<br>
-  备选：<b>まるたか</b>（伊东站步行 2 分钟，刺身付き金目鲷の黒潮煮定食 日元 2,960），官网称年中无休、晚餐 17:00–23:00，但<b>不接受订位</b>、1/2 当晚未单独核实，只能 17:00 开门去排队。</div>
-  <div class="gal"><img src="img/kinmedai.jpg" alt="金目鲷红烧（煮付け）"></div>
-  <div class="move"><b>交通（回程）：伊东 → 田町（约 2 小时 25 分，人民币 101（日元 2,420）/人 + 东京 → 田町）</b><br>
-  ① 伊东站 <b>5 号站台</b>，乘<b>伊东线 20:05 发</b>，25 分钟到<b>热海 20:30</b>。<br>
-  ② 热海站 <b>20 号站台</b>，乘<b>东海道线（往东京方向）20:35 发</b>，到<b>东京站 22:19</b>（伊东 → 东京全程人民币 101（日元 2,420）/人，含热海换乘）。<br>
-  ③ 东京站乘<b>京滨东北线（往大船方向）或山手线</b>，4 站、约 8 分钟到<b>田町</b>，约 <b>22:30 到酒店</b>。<br>
-  早一班备选：伊东 <b>19:13</b> 发 → 热海 19:37 → 东海道线 19:42 → 东京 <b>21:28</b> → 田町约 21:37（晚餐 17:30 吃完才能赶上这班）。<b>注意：</b>两班回程都要在热海换乘，没有伊东直达东京的普通车；新干线（热海 → 东京约 45 分钟）能提前约 40 分钟到，但 3 人要多花约 人民币 320（日元 7,700），没必要。</div>
-</div>
-
-<div class="dayhead" id="d4"><span class="d">周日 1/3 · 购物日（银座 + 秋叶原）</span><span class="w">购物全部集中在这一天，两站山手线串起来</span></div>
-<div class="tl">
-  <div><b class="t">上午</b> 8:00 左右正常起床，楼下全家买点早餐，9:30 左右出发去银座。</div>
-  <div class="move"><b>交通：酒店 → 银座（约 12 分钟，人民币 8（日元 200）/人）</b><br>
-  田町站 <b>3 号站台</b>，乘<b>京滨东北线（往大宫方向）</b>，<b>3 站、7 分钟</b>（浜松町 → 新桥）到<b>有乐町</b>；出站按站内<b>银座方向</b>指示牌走，步行约 5 分钟到<b>银座四丁目</b>。备选：步行 6 分钟到三田站，乘都营浅草线到东银座（12 分钟），不如 JR 这条顺。</div>
-  <div><b class="t">下午</b> 新年初卖购物：<b>银座主场</b>——旗舰店 + 百货（三越、松屋、GINZA SIX、无印 / 优衣库旗舰），买完回酒店放下——所有购物集中在这一天，不拖着行李移动。<b>伴手礼在银座下午买齐</b>（秋叶原不卖伴手礼）。</div>
-  <div class="move"><b>交通：银座 → 秋叶原（约 6 分钟，约 人民币 7（日元 170）/人）</b><br>
-  有乐町站乘<b>山手线外环（往上野方向）</b>，<b>3 站</b>（东京 → 神田）到<b>秋叶原</b>。周日 13:00–17:00 中央通步行者天国（冬季时段），主街封路只走行人。</div>
-  <div><b class="t">傍晚 · 秋叶原</b>：<b>Yodobashi Camera Akiba</b>（9:30–22:00，免税，相机 / 电器大楼）→ <b>Animate / Mandarake / Radio 会馆</b>（动漫、手办）→ <b>Super Potato</b> 等复古游戏店。二手随身听 / 相机可以顺路看一眼 Sofmap、じゃんぱら。提醒：京都那次的结论是日本买电器不划算，以看为主，真要买先比国内价。</div>
-  <div class="meal"><b>晚餐</b>：秋叶原附近解决（拉面、牛排、居酒屋都多），吃完回酒店。</div>
-  <div class="move"><b>交通：秋叶原 → 酒店（约 14 分钟，约 人民币 8（日元 200）/人）</b><br>
-  秋叶原站乘<b>山手线外环（往东京 / 品川方向）</b>，<b>6 站</b>（神田 → 东京 → 有乐町 → 新桥 → 浜松町）到<b>田町</b>，步行 4 分钟回酒店。</div>
+  <div class="ev"><span class="tt">08:00</span><div class="tx">正常起床，楼下全家买点早餐，9:30 左右出发去银座。</div></div>
+  <div class="ev mv"><span class="tt">09:30</span><div class="tx">
+    <div class="route"><span>酒店 → 银座</span><span class="rp">约 12 分钟 · 人民币 8（日元 200）/人</span></div>
+    <ul class="steps">
+      <li><span class="k">田町站 3 号站台</span> · 乘京滨东北线（往大宫方向），3 站、7 分钟（浜松町 → 新桥）到有乐町</li>
+      <li>出站按站内银座方向指示牌走，步行约 5 分钟到银座四丁目。备选：步行 6 分钟到三田站，乘都营浅草线到东银座（12 分钟），不如 JR 这条顺</li>
+    </ul>
+  </div></div>
+  <div class="ev"><span class="tt">下午</span><div class="tx">新年初卖购物：<b>银座主场</b>——旗舰店 + 百货（三越、松屋、GINZA SIX、无印 / 优衣库旗舰），买完回酒店放下。<b>伴手礼在银座下午买齐</b>（秋叶原不卖伴手礼）。</div></div>
+  <div class="ev mv"><span class="tt">傍晚</span><div class="tx">
+    <div class="route"><span>银座 → 秋叶原</span><span class="rp">约 6 分钟 · 约 人民币 7（日元 170）/人</span></div>
+    <ul class="steps">
+      <li>有乐町站乘山手线外环（往上野方向），3 站（东京 → 神田）到秋叶原</li>
+      <li>周日 13:00–17:00 中央通步行者天国（冬季时段），主街封路只走行人</li>
+    </ul>
+  </div></div>
+  <div class="ev"><span class="tt">傍晚</span><div class="tx"><b>秋叶原</b>：Yodobashi Camera Akiba（9:30–22:00，免税，相机 / 电器大楼）→ Animate / Mandarake / Radio 会馆（动漫、手办）→ Super Potato 等复古游戏店。二手随身听 / 相机可以顺路看一眼 Sofmap、じゃんぱら。提醒：京都那次的结论是日本买电器不划算，以看为主，真要买先比国内价。</div></div>
+  <div class="ev"><span class="tt">晚餐</span><div class="tx">秋叶原附近解决（拉面、牛排、居酒屋都多），吃完回酒店。</div></div>
+  <div class="ev mv"><span class="tt">回程</span><div class="tx">
+    <div class="route"><span>秋叶原 → 酒店</span><span class="rp">约 14 分钟 · 约 人民币 8（日元 200）/人</span></div>
+    <ul class="steps">
+      <li>秋叶原站乘山手线外环（往东京 / 品川方向），6 站（神田 → 东京 → 有乐町 → 新桥 → 浜松町）到田町，步行 4 分钟回酒店</li>
+    </ul>
+  </div></div>
 </div>
 
 <div class="dayhead" id="d5"><span class="d">周一 1/4 · 须贺神社打卡 + 回程</span><span class="w">15:00 起飞，上午只够一件事</span></div>
 <div class="tl">
-  <div class="move"><b>交通：酒店 → 四谷（约 25 分钟，人民币 11（日元 260）/人）</b><br>
-  ① 田町站 <b>5 号站台</b>，乘<b>山手线（往东京方向，内环）09:00 发</b>，<b>5 站、11 分钟</b>（浜松町 → 新桥 → 有乐町 → 东京）到<b>神田 09:11</b>。<br>
-  ② 神田站内换乘<b>中央快速线（往高尾方向）2 号站台，09:14 发</b>，<b>2 站、7 分钟</b>（御茶水）到<b>四谷 09:21</b>。这条纯 JR 路线只比地铁换乘版慢 3 分钟，但不用换两次地铁，首选这条。</div>
-  <div><b class="t">09:30–10:00</b> <b>四谷须贺神社</b>：出站后按站内指示往须贺神社方向走，步行约 7 分钟到参道那段红扶手楼梯（《你的名字》结尾重逢的楼梯），<b>只拍照、不参拜</b>，约 30 分钟。1/4 人潮已散，不用排队。</div>
-  <div class="gal"><img src="img/suga1.jpg" alt="须贺神社参道楼梯（红色扶手）"></div>
-  <div class="move"><b>交通：四谷 → 酒店取行李（约 25 分钟）</b><br>
-  四谷站 <b>中央快速线 2 号站台，10:31 发</b> → <b>神田 10:38</b> → 站内换乘<b>山手线 5 号站台，10:41 发</b> → <b>田町 10:52</b>。回酒店取行李、退房（11:00 前）。</div>
-  <div><b class="t">11:00 前</b> 回酒店取行李。伴手礼别留到今天——1/3 晚上在银座买齐，或到机场免税店补；返程日上午不加行程（京都教训：14:00 的航班上午就没了，15:00 也一样）。</div>
-  <div class="move"><b>交通：酒店 → 羽田（约 26 分钟，人民币 28（日元 680）/人），12:00 出发</b><br>
-  ① <b>12:00</b> 从酒店出发，步行 4 分钟到田町站。<br>
-  ② 田町站乘<b>山手线（往品川方向）12:00 发</b>，<b>1 站、2 分钟</b>到<b>浜松町 12:02</b>。<br>
-  ③ 浜松町站内跟着 <b>Tokyo Monorail</b> 指示牌换乘，<b>2 号站台，空港快速 12:10 发</b>，约 <b>12:22 到羽田 T3</b>（国际线航站楼；T1 是 12:26）。13:00 前到机场值机，时间宽裕。</div>
-  <div><b class="t">15:00</b> 东京飞北京（以出票时间为准）。</div>
+  <div class="ev mv"><span class="tt">09:00</span><div class="tx">
+    <div class="route"><span>酒店 → 四谷</span><span class="rp">约 25 分钟 · 人民币 11（日元 260）/人</span></div>
+    <ul class="steps">
+      <li><span class="k">田町站 5 号站台</span> · 乘山手线（往东京方向，内环）09:00 发，5 站、11 分钟（浜松町 → 新桥 → 有乐町 → 东京）到神田 09:11</li>
+      <li><span class="k">神田站 2 号站台</span> · 换乘中央快速线（往高尾方向）09:14 发，2 站、7 分钟（御茶水）到四谷 09:21。这条纯 JR 路线只比地铁换乘版慢 3 分钟，但不用换两次地铁，首选这条</li>
+    </ul>
+  </div></div>
+  <div class="ev"><span class="tt">09:30</span><div class="tx"><b>四谷须贺神社</b>（到 10:00）：出站后按站内指示往须贺神社方向走，步行约 7 分钟到参道那段红扶手楼梯（《你的名字》结尾重逢的楼梯），<b>只拍照、不参拜</b>，约 30 分钟。1/4 人潮已散，不用排队。</div></div>
+</div>
+<div class="gal"><img src="img/suga1.jpg" alt="须贺神社参道楼梯（红色扶手）"></div>
+<div class="tl">
+  <div class="ev mv"><span class="tt">10:31</span><div class="tx">
+    <div class="route"><span>四谷 → 酒店取行李</span><span class="rp">约 25 分钟</span></div>
+    <ul class="steps">
+      <li>四谷站中央快速线 2 号站台，10:31 发 → 神田 10:38 → 站内换乘山手线 5 号站台，10:41 发 → 田町 10:52</li>
+      <li>回酒店取行李、退房（11:00 前）。伴手礼别留到今天——1/3 晚上在银座买齐，或到机场免税店补</li>
+    </ul>
+  </div></div>
+  <div class="ev mv"><span class="tt">12:00</span><div class="tx">
+    <div class="route"><span>酒店 → 羽田</span><span class="rp">约 26 分钟 · 人民币 28（日元 680）/人</span></div>
+    <ul class="steps">
+      <li>12:00 从酒店出发，步行 4 分钟到田町站</li>
+      <li>田町站乘山手线（往品川方向）12:00 发，1 站、2 分钟到浜松町 12:02</li>
+      <li>浜松町站内跟着 Tokyo Monorail 指示牌换乘，2 号站台，空港快速 12:10 发，约 12:22 到羽田 T3（国际线航站楼；T1 是 12:26）。13:00 前到机场值机，时间宽裕</li>
+    </ul>
+  </div></div>
+  <div class="ev"><span class="tt">15:00</span><div class="tx">东京飞北京（以出票时间为准）。</div></div>
 </div>
 
-<h2 id="stay">住宿（已定） <small>相铁 Fresa Inn 田町，2026-12-10 Qi 定；以下价格为 2026-12-10 约 10:30（日本时间）Agoda 实查，2 间房 × 4 晚含税总价；未下单</small></h2>
-<div class="callout green">
-<b>已定：相铁 Fresa Inn 田町（Sotetsu Fresa Inn Tokyo Tamachi）</b>——夫妻一间、侄子单独一间，两间都是双人房。地址：〒108-0023 东京都港区芝浦 3-14-21（3-14-21 Shibaura, Minato-ku, Tokyo），电话 +81-3-5442-2031。官网：<a href="https://en.sotetsu-hotels.com/fresa-inn/tamachi/">en.sotetsu-hotels.com/fresa-inn/tamachi/</a> ｜ Agoda：<a href="https://www.agoda.com/sotetsu-fresa-inn-tokyo-tamachi/hotel/tokyo-jp.html?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&numberofchildren=0&currency=JPY&hid=478190&adults=3&rooms=2&los=4&pslc=1">看房</a>
-</div>
+<h2 id="stay">住宿（已定） <small>相铁 Fresa Inn 田町，2026-12-10 Qi 定；未下单</small></h2>
 <div class="card">
-<p><b>从田町站走过去（官网路线，步行 4 分钟）：</b>田町站走<b>东口（芝浦口）</b>出站 → 左转直行 → 第 3 条街（御田通り）左转、沿右侧走 → 第 4 条街右转 → 经过全家、芝浦公园在左手边 → 酒店就在眼前（本馆；别馆过信号灯左转）。三田站 A4 出口步行 7 分钟也可到。</p>
-<p><b>房间：</b>两间都是 <b>Double Room（禁烟），12㎡，席梦思双人床 140cm</b>，每间最多住 2 人。12/31–1/4 这档期该房型 Agoda 显示“只剩最后 2 间”，正好就是要的 2 间。入住 15:00、退房 11:00，前台 24 小时。早餐不含。酒店自助 6:30–10:00，另付 日元 1,980/人/晚——Qi 已定不吃自助，便利店解决（去田町站的路上就有一家全家）。</p>
-<table>
-<tr><th>方案（Agoda，同房型）</th><th class="num">4 晚总价（2 间房）</th><th>取消 / 付款</th></tr>
-<tr><td><b>现付最便宜</b></td><td class="num"><b>人民币 6,174（日元 148,064）</b></td><td>免费取消期已过（22 天前，约 12/9 截止）；现在取消收 29%，2 天内取消收全款</td></tr>
-<tr><td><b>后付（推荐）</b></td><td class="num"><b>人民币 6,262（日元 150,162）</b></td><td><b>12/29 前免费取消</b>，12/27 前不用付款；只比现付贵 日元 2,098（约人民币 87）</td></tr>
-<tr><td>含早餐 · 现付</td><td class="num">人民币 6,985（日元 167,500）</td><td>取消规则同现付最便宜</td></tr>
-<tr><td>含早餐 · 后付</td><td class="num">人民币 7,084（日元 169,872）</td><td>12/29 前免费取消</td></tr>
-</table>
-<p class="small"><b>价格变化：</b>12 月 2 日查的时候最便宜是人民币 5,336（日元 128,124），8 天涨了日元 19,940（约人民币 838）。<b>建议选后付那档</b>：只贵约人民币 87，但 12/29 前都能免费取消，等于花 87 块买 19 天反悔期。含早餐那两档不用考虑——早餐已定便利店解决。</p>
-<p class="small"><b>宿泊税到店另付</b>，不在上面总价里：Agoda 没给出这档期的具体金额；按现行东京标准（每晚房费 15,000 日元以上收 200 日元/人/晚），3 人 4 晚约 <b>人民币 100（日元 2,400）</b>，入住时以前台为准。</p>
-<p class="small">三井花园与 Airbnb 候选（v21 之前列的）已全部从本页删除，不再保留。</p>
+  <p><b>相铁 Fresa Inn 田町（Sotetsu Fresa Inn Tokyo Tamachi）</b>——夫妻一间、侄子单独一间，两间都是双人房。地址：〒108-0023 东京都港区芝浦 3-14-21，电话 +81-3-5442-2031。官网：<a href="https://en.sotetsu-hotels.com/fresa-inn/tamachi/">en.sotetsu-hotels.com/fresa-inn/tamachi/</a> ｜ Agoda：<a href="https://www.agoda.com/sotetsu-fresa-inn-tokyo-tamachi/hotel/tokyo-jp.html?site_id=1977059&checkin=2026-12-31&checkout=2027-01-04&numberofchildren=0&currency=JPY&hid=478190&adults=3&rooms=2&los=4&pslc=1">看房</a></p>
+  <p><b>从田町站走过去（官网路线，步行 4 分钟）：</b>田町站走<b>东口（芝浦口）</b>出站 → 左转直行 → 第 3 条街（御田通り）左转、沿右侧走 → 第 4 条街右转 → 经过全家、芝浦公园在左手边 → 酒店就在眼前（本馆；别馆过信号灯左转）。三田站 A4 出口步行 7 分钟也可到。</p>
+  <p><b>房间：</b>两间都是 <b>Double Room（禁烟），12㎡，席梦思双人床 140cm</b>，每间最多住 2 人。入住 15:00、退房 11:00，前台 24 小时。早餐不含（酒店自助 1,980/人/晚，不吃；便利店解决）。</p>
+  <table>
+    <tr><th>方案（Agoda，2026-12-10 实查，2 间房 × 4 晚含税）</th><th class="num">总价</th><th>取消 / 付款</th></tr>
+    <tr><td>现付最便宜</td><td class="num">人民币 6,174（日元 148,064）</td><td>免费取消期已过；现在取消收 29%，2 天内收全款</td></tr>
+    <tr><td><b>后付（推荐）</b></td><td class="num"><b>人民币 6,262（日元 150,162）</b></td><td><b>12/29 前免费取消</b>，12/27 前不用付款；只比现付贵约人民币 87</td></tr>
+  </table>
+  <p class="small">宿泊税到店另付，约 人民币 100（日元 2,400，按现行标准估算，以前台为准）；Agoda 没给出这档期的具体金额。</p>
 </div>
+<div class="note"><b>价格变化：</b>12 月 2 日查的时候最便宜是人民币 5,336（日元 128,124），8 天涨了约人民币 838；最便宜房型只剩最后 2 间，正好是要的 2 间。</div>
 
-<h2 id="tickets">订票时间点</h2>
+<h2 id="todo">出发前要办的事</h2>
 <div class="card">
-<ul>
-<li><b>住宿（尽快）</b>：最便宜房型只剩最后 2 间，价格 8 天涨了约人民币 838。建议订<b>后付档（人民币 6,262，12/29 前免费取消）</b>，订完等于锁价又留了反悔期。订的时候确认：两间房都要禁烟双人房、入住人姓名 Zongqi Wei 等 3 人、12/31 约 23:00 到店。</li>
-<li><b>伊东晚餐（尽快）</b>：入船 1/2 19:00、3 人，Tabelog 日历显示有位，元旦晚上建议现在就订（<a href="https://tabelog.com/shizuoka/A2205/A220503/22016014/">Tabelog 在线订</a> 或电话 050-5596-8528）。备选まるたか不接受订位，只能现场排队。</li>
-<li><b>罗曼史指定席（提前订）</b>：1/1 是元旦假期，箱根 11 号（10:25 发）和箱根 28 号（18:45 发）的指定席建议提前在小田急官网 / 窗口订好，现场买可能没位；特急券 1,200 日元/人/程。箱根フリーパス 2 日券可当天在新宿小田急窗口买。</li>
-<li><s>踊り子号抢票（原 12/1、12/3）</s>：已随方案改定<b>全部取消</b>，不用管了</li>
-</ul>
+  <ul>
+    <li><b>住宿（尽快）：</b>订后付档（人民币 6,262，12/29 前免费取消），订完等于锁价又留了反悔期。确认：两间房都要禁烟双人房、入住人姓名 Zongqi Wei 等 3 人、12/31 约 23:00 到店。</li>
+    <li><b>伊东晚餐（尽快）：</b>入船 1/2 19:00、3 人，Tabelog 日历显示有位，元旦晚上建议现在就订（<a href="https://tabelog.com/shizuoka/A2205/A220503/22016014/">Tabelog 在线订</a> 或电话 050-5596-8528）。备选まるたか不接受订位，只能现场排队。</li>
+    <li><b>罗曼史指定席（提前订）：</b>1/1 是元旦假期，Super Hakone 9 号（10:00 发）和箱根 28 号（18:45 发）的指定席建议提前在小田急官网 / 窗口订好；特急券 1,200 日元/人/程。箱根フリーパス 2 日券可当天在新宿小田急窗口买。</li>
+  </ul>
 </div>
 
-<h2 id="sum">花费汇总 <small>3 位成人；住宿已定，按后付档计；机票已出票，不计入</small></h2>
+<h2 id="sum">花费汇总 <small>3 位成人；住宿按后付档计；机票已出票，不计入</small></h2>
 <div class="card">
-<table>
-<tr><th>项目</th><th>说明</th><th class="num">金额</th></tr>
-<tr><td>住宿（相铁田町，后付档）</td><td>2 间双人房 × 4 晚，含税；12/29 前免费取消</td><td class="num">人民币 6,262（日元 150,162）</td></tr>
-<tr><td>宿泊税（到店付）</td><td>按现行标准估算，3 人 × 4 晚，以前台为准</td><td class="num">约 人民币 100（日元 2,400）</td></tr>
-<tr><td>伊豆往返交通</td><td>田町⇄伊豆高原普通车往返：东海道线 + 伊东线 + 伊豆急行，3 人（实查价）</td><td class="num">人民币 804（日元 19,290）</td></tr>
-<tr><td>箱根フリーパス（2 日券）</td><td>新宿出发 7,100 × 3 人，含小田急往返 + 箱根区内交通乗り放題</td><td class="num">人民币 888（日元 21,300）</td></tr>
-<tr><td>彫刻の森美術館</td><td>日元 2,000 × 3 人（网上 1,800；持フリーパス每人减 100）</td><td class="num">人民币 250（日元 6,000）</td></tr>
-<tr><td>罗曼史特急券</td><td>新宿⇄汤本 1,200 × 2 程 × 3 人（网上 1,150）；坐普通急行约 2 小时可不买</td><td class="num">约 人民币 300（日元 7,200）</td></tr>
-<tr><td>羽田⇄酒店 + 市内交通</td><td>单轨 + 山手线 + 有乐町 / 四谷往返 + 1/3 银座→秋叶原→田町，3 人（实查价；秋叶原两段为短途估算）</td><td class="num">约 人民币 443（日元 10,620）</td></tr>
-<tr><td>大室山缆椅 + 仙人掌动物园</td><td>门票未复核，估算</td><td class="num">约 人民币 300</td></tr>
-<tr><td>餐饮</td><td>4 天 3 人，含伊东入船金目鲷定食一顿（约人民币 698），估算</td><td class="num">约 人民币 2,400</td></tr>
-<tr class="total"><td>全部合计（含住宿 + 宿泊税）</td><td></td><td class="num">约 人民币 11,747</td></tr>
-</table>
-<p class="small">不含住宿的已知项合计约 人民币 5,385。购物不计入（1/3 自行掌握）。价格为 2026-12-10 实查/估算，订前复核。</p>
+  <table>
+    <tr><th>项目</th><th>说明</th><th class="num">金额</th></tr>
+    <tr><td>住宿（相铁田町，后付档）</td><td>2 间双人房 × 4 晚，含税；12/29 前免费取消</td><td class="num">人民币 6,262（日元 150,162）</td></tr>
+    <tr><td>宿泊税（到店付）</td><td>3 人 × 4 晚，估算</td><td class="num">约 人民币 100（日元 2,400）</td></tr>
+    <tr><td>伊豆往返交通</td><td>田町⇄伊豆高原普通车往返，3 人</td><td class="num">人民币 804（日元 19,290）</td></tr>
+    <tr><td>箱根フリーパス（2 日券）</td><td>新宿出发 7,100 × 3 人</td><td class="num">人民币 888（日元 21,300）</td></tr>
+    <tr><td>彫刻の森美術館</td><td>2,000 × 3 人</td><td class="num">人民币 250（日元 6,000）</td></tr>
+    <tr><td>罗曼史特急券</td><td>1,200 × 2 程 × 3 人</td><td class="num">约 人民币 300（日元 7,200）</td></tr>
+    <tr><td>羽田⇄酒店 + 市内交通</td><td>单轨 + 山手线，3 人</td><td class="num">约 人民币 443（日元 10,620）</td></tr>
+    <tr><td>大室山缆椅 + 仙人掌动物园</td><td>门票未复核，估算</td><td class="num">约 人民币 300</td></tr>
+    <tr><td>餐饮</td><td>4 天 3 人，含入船一顿（约 698）</td><td class="num">约 人民币 2,400</td></tr>
+    <tr class="total"><td>全部合计（含住宿 + 宿泊税）</td><td></td><td class="num">约 人民币 11,747</td></tr>
+  </table>
+  <p class="small">不含住宿约 人民币 5,385。购物不计入（1/3 自行掌握）。价格为 2026-12-10 实查/估算，订前复核。</p>
 </div>
 
-<div class="foot">行程版本 v25（2026-12-10：早餐改便利店解决，不吃酒店自助；1/2 的早餐前一晚在全家买好带上车；其余同 v24）· 住宿与晚餐尚未下单，见「订票时间点」</div>
+<div class="foot">行程版本 v26（2026-12-10 重新排版：时间线 + 一事一卡，正文 13px、页面 1024px，删掉重复内容；事实、时间、价格与 v25 一致）· 交通时间均为 2026-12-10 在 Jorudan / 小田急官网实查（日本时间），站台号以站内显示为准；标「约」的为估算。金额格式：人民币 xxx（日元 xxx），按 日元 100 ≈ 人民币 4.17 换算。住宿与晚餐尚未下单，见「出发前要办的事」。</div>
 </div>
 </body>
 </html>
